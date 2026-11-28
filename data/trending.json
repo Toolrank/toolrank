@@ -1,92 +1,92 @@
 {
- "fetched": "2026-11-27 19:57 UTC",
- "fetched_ts": 1795809470,
- "stars_baseline": "2026-11-20",
+ "fetched": "2026-11-28 20:04 UTC",
+ "fetched_ts": 1795896298,
+ "stars_baseline": "2026-11-21",
  "repos_tracked": 15,
  "stars": [
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 513,
-   "stars": 7934,
+   "gained": 538,
+   "stars": 7997,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 481,
-   "stars": 113654,
+   "gained": 425,
+   "stars": 113644,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 384,
-   "stars": 7732,
+   "gained": 408,
+   "stars": 7787,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 292,
-   "stars": 109249,
+   "gained": 340,
+   "stars": 109307,
    "url": "https://github.com/google-gemini/gemini-cli"
+  },
+  {
+   "tool": "shadcn lint",
+   "repo": "shadcn-ui/lint",
+   "gained": 288,
+   "stars": 3716,
+   "url": "https://github.com/shadcn-ui/lint"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 238,
-   "stars": 5529,
+   "gained": 236,
+   "stars": 5552,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 154,
-   "stars": 4971,
+   "gained": 158,
+   "stars": 4986,
    "url": "https://github.com/ZJU-REAL/Easel"
-  },
-  {
-   "tool": "shadcn lint",
-   "repo": "shadcn-ui/lint",
-   "gained": 152,
-   "stars": 3550,
-   "url": "https://github.com/shadcn-ui/lint"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 54,
-   "stars": 3966,
+   "gained": 58,
+   "stars": 3974,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "vibe-wise",
    "repo": "nykooi1/vibe-wise",
    "gained": 34,
-   "stars": 4460,
+   "stars": 4462,
    "url": "https://github.com/nykooi1/vibe-wise"
   },
   {
-   "tool": "ReelMimic",
-   "repo": "edenfunf/reelmimic",
-   "gained": 27,
-   "stars": 2107,
-   "url": "https://github.com/edenfunf/reelmimic"
+   "tool": "jevgrep",
+   "repo": "dzhng/jevgrep",
+   "gained": 20,
+   "stars": 3278,
+   "url": "https://github.com/dzhng/jevgrep"
   }
  ],
  "hn": [
   {
    "tool": "Kagi",
    "stories": 3,
-   "points": 614,
+   "points": 621,
    "top_title": "Kagi Mail (public beta)",
    "top_url": "https://news.ycombinator.com/item?id=50615481"
   },
   {
    "tool": "Claude",
-   "stories": 8,
-   "points": 285,
+   "stories": 10,
+   "points": 293,
    "top_title": "Progress map for the Lean formalization of Alessandro Masullo's manuscript",
    "top_url": "https://news.ycombinator.com/item?id=50605045"
   },
@@ -107,7 +107,7 @@
   {
    "tool": "Google AI Mode",
    "stories": 1,
-   "points": 11,
+   "points": 12,
    "top_title": "Google Search now ignores `site:` operator for anonymous users",
    "top_url": "https://news.ycombinator.com/item?id=50660723"
   },
