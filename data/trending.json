@@ -1,77 +1,77 @@
 {
- "fetched": "2026-11-28 20:04 UTC",
- "fetched_ts": 1795896298,
- "stars_baseline": "2026-11-21",
+ "fetched": "2026-11-29 17:53 UTC",
+ "fetched_ts": 1795974798,
+ "stars_baseline": "2026-11-22",
  "repos_tracked": 15,
  "stars": [
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 538,
-   "stars": 7997,
+   "gained": 572,
+   "stars": 8077,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
-  },
-  {
-   "tool": "OpenAI Whisper",
-   "repo": "openai/whisper",
-   "gained": 425,
-   "stars": 113644,
-   "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 408,
-   "stars": 7787,
+   "gained": 435,
+   "stars": 7843,
    "url": "https://github.com/Oldcircle/geo-sleuth"
+  },
+  {
+   "tool": "OpenAI Whisper",
+   "repo": "openai/whisper",
+   "gained": 392,
+   "stars": 113734,
+   "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 340,
-   "stars": 109307,
+   "gained": 376,
+   "stars": 109368,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "shadcn lint",
    "repo": "shadcn-ui/lint",
-   "gained": 288,
-   "stars": 3716,
+   "gained": 355,
+   "stars": 3795,
    "url": "https://github.com/shadcn-ui/lint"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 236,
-   "stars": 5552,
+   "gained": 240,
+   "stars": 5576,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 158,
-   "stars": 4986,
+   "gained": 168,
+   "stars": 5005,
    "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 58,
-   "stars": 3974,
+   "gained": 59,
+   "stars": 3986,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "vibe-wise",
    "repo": "nykooi1/vibe-wise",
-   "gained": 34,
-   "stars": 4462,
+   "gained": 35,
+   "stars": 4464,
    "url": "https://github.com/nykooi1/vibe-wise"
   },
   {
    "tool": "jevgrep",
    "repo": "dzhng/jevgrep",
-   "gained": 20,
-   "stars": 3278,
+   "gained": 21,
+   "stars": 3281,
    "url": "https://github.com/dzhng/jevgrep"
   }
  ],
@@ -79,14 +79,14 @@
   {
    "tool": "Kagi",
    "stories": 3,
-   "points": 621,
+   "points": 623,
    "top_title": "Kagi Mail (public beta)",
    "top_url": "https://news.ycombinator.com/item?id=50615481"
   },
   {
    "tool": "Claude",
-   "stories": 10,
-   "points": 293,
+   "stories": 11,
+   "points": 295,
    "top_title": "Progress map for the Lean formalization of Alessandro Masullo's manuscript",
    "top_url": "https://news.ycombinator.com/item?id=50605045"
   },
@@ -107,16 +107,9 @@
   {
    "tool": "Google AI Mode",
    "stories": 1,
-   "points": 12,
+   "points": 13,
    "top_title": "Google Search now ignores `site:` operator for anonymous users",
    "top_url": "https://news.ycombinator.com/item?id=50660723"
-  },
-  {
-   "tool": "Replit",
-   "stories": 3,
-   "points": 6,
-   "top_title": "Throwing Headcount at the Problem",
-   "top_url": "https://news.ycombinator.com/item?id=50622607"
   },
   {
    "tool": "Perplexity",
@@ -124,6 +117,13 @@
    "points": 4,
    "top_title": "Freeze the Web with Perplexity Time Machine",
    "top_url": "https://news.ycombinator.com/item?id=50669731"
+  },
+  {
+   "tool": "Replit",
+   "stories": 1,
+   "points": 2,
+   "top_title": "Throwing Headcount at the Problem",
+   "top_url": "https://news.ycombinator.com/item?id=50622607"
   },
   {
    "tool": "LlamaIndex",
