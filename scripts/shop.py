@@ -48,9 +48,13 @@ def sellable(p):
             and (bool(p.get("stripe_link")) or p.get("order_by_email") is True))
 def money(v): return f"A${v:,.2f}"
 def img(p): return p.get("image") or f"/assets/img/cat-{p['category']}.webp"
+def sydney_today():  # sale dates are Sydney dates (matches worker/checkout.js); CI runs in UTC
+    from zoneinfo import ZoneInfo
+    return datetime.datetime.now(ZoneInfo("Australia/Sydney")).date().isoformat()
+
 def on_sale(p):
     if not (isinstance(p.get("regular_price"), (int, float)) and p["regular_price"] > p["our_price"] and p.get("sale_ends")): return False
-    return datetime.date.today().isoformat() <= p["sale_ends"]
+    return sydney_today() <= p["sale_ends"]
 def nice_date(iso):
     d = datetime.date.fromisoformat(iso[:10]); return f"{d.day} {d.strftime('%b %Y')}"
 def order_href(p):
@@ -125,7 +129,8 @@ def header(icons=True):
     return ('<a class="skip" href="#main">Skip to content</a><header class="hd"><div class="wrap hdr">' + LOGO + search_form("hs", "q1") +
             f'<nav class="hico" aria-label="Help"><a href="/shop/shipping/">{ic("help")}<span>Help</span></a><a href="mailto:{MAIL}?subject={urllib.parse.quote("Quote request")}">{ic("quote")}<span>Get a quote</span></a>{cart_link(ic("cart"))}</nav></div>'
             '<div class="nb"><div class="wrap nbr"><details class="allc"><summary>' + ic("menu") + 'All Categories</summary><div class="allm">' + cats + '<a href="/shop/">All products</a></div></details>'
-            '<nav class="nl" aria-label="Main"><a href="/">Home</a><a href="/shop/">Shop</a><a href="/shop/furniture/">Furniture</a><a href="/shop/home-living/">Home</a><a href="/shop/kitchen/">Kitchen</a><a href="/shop/bbq-camping/">BBQ &amp; Camping</a><a href="/shop/#sale">Launch sale</a>'
+            '<nav class="nl" aria-label="Main"><a href="/">Home</a><a href="/shop/">Shop</a><a href="/shop/furniture/">Furniture</a><a href="/shop/home-living/">Home</a><a href="/shop/kitchen/">Kitchen</a><a href="/shop/bbq-camping/">BBQ &amp; Camping</a>'
+            + ('<a href="/shop/#sale">Launch sale</a>' if any(on_sale(p) for p in PJ["products"] if sellable(p)) else '') +
             f'<a href="{trade}">Trade &amp; Bulk</a><a class="nx" href="/shop/shipping/">Shipping</a><a class="nx" href="/shop/returns/">Returns</a><a href="mailto:{MAIL}">Contact</a></nav>'
             '<p class="strip">' + ic("pin") + 'Australian suppliers<span>|</span>' + ic("truck") + 'Ships direct</p></div></div></header>')
 
@@ -701,7 +706,7 @@ def build(out=None, preview=False):
     out = pathlib.Path(out) if out else ROOT
     bad = [p["id"] for p in PJ["products"] if p.get("category") not in CAT]
     if bad: raise SystemExit(f"products.json: unknown category for {bad}")
-    today = datetime.date.today().isoformat()
+    today = sydney_today()
     for p in PJ["products"]:  # launch sale over: the stated regular price applies from the day after sale_ends
         if p.get("sale_ends") and today > p["sale_ends"] and isinstance(p.get("regular_price"), (int, float)): p["our_price"] = p["regular_price"]
     C = chrome()
