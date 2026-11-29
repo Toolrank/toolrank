@@ -259,6 +259,9 @@ def banner():
 
 # ---------- pages ----------
 def listed(prods): return [p for p in prods if sellable(p)]
+def ptitle(p):  # product <title>: add the category for search context when it still fits (~60 chars)
+    t = f'{p["name"]} | {CAT[p["category"]]["title"]} | ToolRank'
+    return t if len(t) <= 60 else f'{p["name"]} | ToolRank'
 def sale_items(prods): return [p for p in listed(prods) if on_sale(p)]
 def newest(prods):
     rest = [p for p in listed(prods) if not on_sale(p)]
@@ -373,7 +376,7 @@ def product_page(C, p, prods, preview):
                              "availability": "https://schema.org/InStock" if p.get("stock") == "in_stock" else "https://schema.org/LimitedAvailability",
                              **({"priceValidUntil": p["sale_ends"]} if on_sale(p) else {})}
     ld.append(prod)
-    return doc(C, prods, head(f'{p["name"]} | ToolRank', f'{p["name"]}, {money(p["our_price"])}. {p.get("description") or ""}', f'/shop/p/{p["id"]}/', ld, image=ims[0]), main, preview)
+    return doc(C, prods, head(ptitle(p), f'{p["name"]}, {money(p["our_price"])}. {p.get("description") or ""}', f'/shop/p/{p["id"]}/', ld, image=ims[0]), main, preview)
 
 # ---------- bulk catalogue (data/dsz/cards.json): category/subcategory listings, data chunks, sharded search ----------
 IMGB = DZ.get("img_base", "")
