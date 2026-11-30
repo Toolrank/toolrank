@@ -99,7 +99,7 @@ Page: https://toolrank.io/best/image/
 14. Photoroom (freemium; audience: both): AI background removal and product photo editing. https://www.photoroom.com
 15. Seedream (ByteDance) (freemium; audience: consumer): ByteDance Seed's image generation and editing model. https://seed.bytedance.com/en/seedream4_0
 16. ComfyUI (freemium; audience: consumer): Open-source node-based interface for running image and video models. https://www.comfy.org
-17. Anatomy (freemium; audience: consumer): Agent skill that creates detailed interactive isometric illustrations of machines. New open-source launch on GitHub. https://skills.wheresryan.sh/anatomy
+17. Anatomy (freemium; audience: consumer): Agent skill that creates detailed interactive isometric illustrations of machines. New open-source launch on GitHub. https://github.com/wheresryan22/anatomy
 18. logo-design-skill (free; audience: consumer): Logo-design skill for Claude, Gemini CLI and Codex with SVG output. New open-source launch on GitHub. https://github.com/kaankiziltug/logo-design-skill
 19. Goldie (free; audience: consumer): Agentic app store previews and screenshots. New open-source launch on GitHub. https://github.com/software-mansion-labs/goldie
 

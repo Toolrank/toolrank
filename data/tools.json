@@ -4320,7 +4320,7 @@
     },
     {
      "name": "Anatomy",
-     "url": "https://skills.wheresryan.sh/anatomy",
+     "url": "https://github.com/wheresryan22/anatomy",
      "verdict": "Agent skill that creates detailed interactive isometric illustrations of machines. New open-source launch on GitHub.",
      "pricing": "freemium",
      "tags": [
@@ -4329,7 +4329,7 @@
      ],
      "affiliate_url": "",
      "featured": false,
-     "url_check": "200 OK 2026-10-15",
+     "url_check": "200 OK 2026-12-01",
      "audience": "consumer"
     },
     {

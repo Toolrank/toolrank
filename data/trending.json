@@ -1,106 +1,106 @@
 {
- "fetched": "2026-11-29 17:53 UTC",
- "fetched_ts": 1795974798,
- "stars_baseline": "2026-11-22",
+ "fetched": "2026-11-30 22:27 UTC",
+ "fetched_ts": 1796077631,
+ "stars_baseline": "2026-11-23",
  "repos_tracked": 15,
  "stars": [
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 572,
-   "stars": 8077,
+   "gained": 636,
+   "stars": 8198,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 435,
-   "stars": 7843,
+   "gained": 488,
+   "stars": 7929,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 392,
-   "stars": 113734,
+   "gained": 438,
+   "stars": 113849,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 376,
-   "stars": 109368,
+   "gained": 430,
+   "stars": 109447,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "shadcn lint",
    "repo": "shadcn-ui/lint",
-   "gained": 355,
-   "stars": 3795,
+   "gained": 353,
+   "stars": 3805,
    "url": "https://github.com/shadcn-ui/lint"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 240,
-   "stars": 5576,
+   "gained": 247,
+   "stars": 5603,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 168,
-   "stars": 5005,
+   "gained": 174,
+   "stars": 5036,
    "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 59,
-   "stars": 3986,
+   "gained": 54,
+   "stars": 3991,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "vibe-wise",
    "repo": "nykooi1/vibe-wise",
-   "gained": 35,
-   "stars": 4464,
+   "gained": 38,
+   "stars": 4472,
    "url": "https://github.com/nykooi1/vibe-wise"
   },
   {
    "tool": "jevgrep",
    "repo": "dzhng/jevgrep",
    "gained": 21,
-   "stars": 3281,
+   "stars": 3283,
    "url": "https://github.com/dzhng/jevgrep"
   }
  ],
  "hn": [
   {
    "tool": "Kagi",
-   "stories": 3,
-   "points": 623,
-   "top_title": "Kagi Mail (public beta)",
-   "top_url": "https://news.ycombinator.com/item?id=50615481"
+   "stories": 1,
+   "points": 148,
+   "top_title": "Kagi Watch",
+   "top_url": "https://news.ycombinator.com/item?id=50656862"
+  },
+  {
+   "tool": "Grok",
+   "stories": 2,
+   "points": 55,
+   "top_title": "Today, Cursor Becomes Grok Build",
+   "top_url": "https://news.ycombinator.com/item?id=50703885"
   },
   {
    "tool": "Claude",
-   "stories": 11,
-   "points": 295,
-   "top_title": "Progress map for the Lean formalization of Alessandro Masullo's manuscript",
-   "top_url": "https://news.ycombinator.com/item?id=50605045"
-  },
-  {
-   "tool": "Greptile",
-   "stories": 1,
-   "points": 58,
-   "top_title": "How should an LLM see a computer?",
-   "top_url": "https://news.ycombinator.com/item?id=50615520"
+   "stories": 10,
+   "points": 33,
+   "top_title": "The Last Boring Slide",
+   "top_url": "https://news.ycombinator.com/item?id=50646914"
   },
   {
    "tool": "Zapier",
    "stories": 1,
-   "points": 31,
+   "points": 32,
    "top_title": "Zapier offers free MCP tool calls until Jan. 5",
    "top_url": "https://news.ycombinator.com/item?id=50643836"
   },
@@ -110,13 +110,6 @@
    "points": 13,
    "top_title": "Google Search now ignores `site:` operator for anonymous users",
    "top_url": "https://news.ycombinator.com/item?id=50660723"
-  },
-  {
-   "tool": "Perplexity",
-   "stories": 2,
-   "points": 4,
-   "top_title": "Freeze the Web with Perplexity Time Machine",
-   "top_url": "https://news.ycombinator.com/item?id=50669731"
   },
   {
    "tool": "Replit",
@@ -133,18 +126,25 @@
    "top_url": "https://news.ycombinator.com/item?id=50651970"
   },
   {
+   "tool": "Perplexity",
+   "stories": 1,
+   "points": 2,
+   "top_title": "Freeze the Web with Perplexity Time Machine",
+   "top_url": "https://news.ycombinator.com/item?id=50669731"
+  },
+  {
+   "tool": "Google AI Studio (Build)",
+   "stories": 1,
+   "points": 1,
+   "top_title": "Gemini 4 Carbon and Argon API prices double on December 1",
+   "top_url": "https://news.ycombinator.com/item?id=50704481"
+  },
+  {
    "tool": "OpenCode",
    "stories": 1,
    "points": 1,
    "top_title": "OpenCode Compaction",
    "top_url": "https://news.ycombinator.com/item?id=50669372"
-  },
-  {
-   "tool": "Suno",
-   "stories": 1,
-   "points": 1,
-   "top_title": "Dangerously Skip Permissions (Song)",
-   "top_url": "https://news.ycombinator.com/item?id=50641503"
   }
  ]
 }

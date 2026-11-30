@@ -635,11 +635,12 @@ cnt();window.addEventListener("storage",function(){cnt();if(cw)draw()})})();
 """.replace("__CH__", str(CH)).replace("__DELIV__", DELIV).replace("__DELIV2__", DELIV2)
 
 # ---------- policy pages (Australian Consumer Law) ----------
+PTITLE = {"shipping": "Shipping policy and delivery times", "returns": "Returns & refunds policy", "privacy": "Privacy policy"}  # search-friendlier <title>s
 def policy(C, prods, key, title, lead, body, preview):
     upd = CFG.get("policies_updated", "")
     main = (f'<div class="wrap">{crumbs((title, None))}<div class="lay">{sidebar()}<div class="mc"><div class="ph"><h1>{E(title)}</h1><p>{lead}</p></div>'
             f'<div class="prose">{body}<p class="small">{operator()} Contact: <a href="mailto:{MAIL}">{MAIL}</a>. Last updated <time datetime="{upd}">{upd}</time>.</p></div></div></div></div>')
-    return doc(C, prods, head(f"{title} | ToolRank", f"{title} for ToolRank: {re.sub('<[^>]+>', '', lead)}", f"/shop/{key}/", [crumb_ld((title, f"{BASE}/shop/{key}/"))]), main, preview)
+    return doc(C, prods, head(f"{PTITLE.get(key, title)} | ToolRank", f"{title} for ToolRank: {re.sub('<[^>]+>', '', lead)}", f"/shop/{key}/", [crumb_ld((title, f"{BASE}/shop/{key}/"))]), main, preview)
 
 ACL = ("Our goods come with guarantees that cannot be excluded under the Australian Consumer Law. You are entitled to a replacement or refund for a major failure and "
        "compensation for any other reasonably foreseeable loss or damage. You are also entitled to have the goods repaired or replaced if the goods fail to be of acceptable "
@@ -666,7 +667,7 @@ def policies(C, prods, preview):
     who = operator()
     terms = f"""<h2>Who we are</h2><p>{who} &ldquo;We&rdquo;, &ldquo;us&rdquo; and &ldquo;our&rdquo; refer to ToolRank. Contact: <a href="mailto:{MAIL}">{MAIL}</a>.</p>
 <h2>Products</h2><p>We try to describe and picture every product accurately. Photos are supplied by our supplier; check the product details for specifications. We sell tools, equipment and household goods.</p>
-<h2>Prices</h2><p>Prices are in Australian dollars and are the final price, including delivery to Sydney metro. Other areas are confirmed before dispatch (see our <a href="/shop/shipping/">shipping policy</a>). We are not registered for GST, so no GST is charged. Launch sale prices apply until the date shown; after that the regular price shown applies.</p>
+<h2>Prices</h2><p>Prices are in Australian dollars and are the final price, including delivery to Sydney metro. Other areas are confirmed before dispatch (see our <a href="/shop/shipping/">shipping policy</a>). We are not registered for GST, so no GST is charged.</p>
 <h2>How ordering works</h2><p>Add items to your cart and pay by card through Stripe&rsquo;s secure checkout, or use &ldquo;Order by email&rdquo; and we&rsquo;ll send you a secure payment link. Your order is accepted once you pay. If we can&rsquo;t deliver to your address, we refund you in full. We never see or store your full card details.</p>
 <h2>Your order</h2><p>After you pay, you&rsquo;ll receive an order confirmation by email. If an item turns out to be unavailable, or was listed at an obviously wrong price, we&rsquo;ll tell you and give you a full refund for that item.</p>
 <h2>Delivery</h2><p>Delivery is covered in our <a href="/shop/shipping/">shipping policy</a>. Risk in the goods passes to you on delivery.</p>

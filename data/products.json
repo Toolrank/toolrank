@@ -346,10 +346,7 @@
     "Pipe jaws 15–74mm",
     "Replaceable serrated jaws"
    ],
-   "our_price": 86.95,
-   "regular_price": 100.95,
-   "sale_label": "Launch price",
-   "sale_ends": "2026-11-30",
+   "our_price": 100.95,
    "image": "/assets/shop/p/tr-ht-004-1.webp",
    "images": [
     "/assets/shop/p/tr-ht-004-1.webp",
@@ -496,10 +493,7 @@
     "Folds to 105mm",
     "10.9kg"
    ],
-   "our_price": 145.95,
-   "regular_price": 167.95,
-   "sale_label": "Launch price",
-   "sale_ends": "2026-11-30",
+   "our_price": 167.95,
    "image": "/assets/shop/p/tr-bc-001-1.webp",
    "images": [
     "/assets/shop/p/tr-bc-001-1.webp",
@@ -748,10 +742,7 @@
     "Multi-function nozzle",
     "Light and compact"
    ],
-   "our_price": 64.95,
-   "regular_price": 74.95,
-   "sale_label": "Launch price",
-   "sale_ends": "2026-11-30",
+   "our_price": 74.95,
    "image": "/assets/shop/p/tr-gd-001-1.webp",
    "images": [
     "/assets/shop/p/tr-gd-001-1.webp",
@@ -872,10 +863,7 @@
     "1/4 in quick connect",
     "2 extension wands"
    ],
-   "our_price": 103.95,
-   "regular_price": 119.95,
-   "sale_label": "Launch price",
-   "sale_ends": "2026-11-30",
+   "our_price": 119.95,
    "image": "/assets/shop/p/tr-cl-002-1.webp",
    "images": [
     "/assets/shop/p/tr-cl-002-1.webp",
@@ -997,10 +985,7 @@
     "Adjustable dividers",
     "Wall-mountable"
    ],
-   "our_price": 50.95,
-   "regular_price": 58.95,
-   "sale_label": "Launch price",
-   "sale_ends": "2026-11-30",
+   "our_price": 58.95,
    "image": "/assets/shop/p/tr-ws-001-1.webp",
    "images": [
     "/assets/shop/p/tr-ws-001-1.webp",
@@ -1098,10 +1083,7 @@
     "5 castors",
     "Tool tray"
    ],
-   "our_price": 75.95,
-   "regular_price": 87.95,
-   "sale_label": "Launch price",
-   "sale_ends": "2026-11-30",
+   "our_price": 87.95,
    "image": "/assets/shop/p/tr-ws-005-1.webp",
    "images": [
     "/assets/shop/p/tr-ws-005-1.webp",
@@ -1152,10 +1134,7 @@
     "Lockable wheels",
     "Headphone hanger"
    ],
-   "our_price": 103.95,
-   "regular_price": 119.95,
-   "sale_label": "Launch price",
-   "sale_ends": "2026-11-30",
+   "our_price": 119.95,
    "image": "/assets/shop/p/tr-mu-002-1.webp",
    "images": [
     "/assets/shop/p/tr-mu-002-1.webp",
@@ -1180,10 +1159,7 @@
     "Adjustable height",
     "Folding tripod base"
    ],
-   "our_price": 53.95,
-   "regular_price": 61.95,
-   "sale_label": "Launch price",
-   "sale_ends": "2026-11-30",
+   "our_price": 61.95,
    "image": "/assets/shop/p/tr-mu-003-1.webp",
    "images": [
     "/assets/shop/p/tr-mu-003-1.webp",
@@ -1379,10 +1355,7 @@
     "5 adjustable tiers",
     "200kg per tier"
    ],
-   "our_price": 154.95,
-   "regular_price": 178.95,
-   "sale_label": "Launch price",
-   "sale_ends": "2026-11-30",
+   "our_price": 178.95,
    "image": "/assets/shop/p/tr-ws-006-1.webp",
    "images": [
     "/assets/shop/p/tr-ws-006-1.webp",
@@ -1600,10 +1573,7 @@
     "Clear fronts",
     "Bench or wall"
    ],
-   "our_price": 61.95,
-   "regular_price": 70.95,
-   "sale_label": "Launch price",
-   "sale_ends": "2026-11-30",
+   "our_price": 70.95,
    "image": "/assets/shop/p/tr-ws-015-1.webp",
    "images": [
     "/assets/shop/p/tr-ws-015-1.webp",
@@ -1799,10 +1769,7 @@
     "Takes TF card up to 128GB (not included)"
    ],
    "group": "Upgrade older cars",
-   "our_price": 55.95,
-   "regular_price": 64.95,
-   "sale_label": "Launch price",
-   "sale_ends": "2026-11-30",
+   "our_price": 64.95,
    "image": "/assets/shop/p/tr-au-006-1.webp",
    "images": [
     "/assets/shop/p/tr-au-006-1.webp",
@@ -1880,10 +1847,7 @@
     "Gauge, deflator valve, carry bag"
    ],
    "group": "4WD, roof & recovery",
-   "our_price": 72.95,
-   "regular_price": 84.95,
-   "sale_label": "Launch price",
-   "sale_ends": "2026-11-30",
+   "our_price": 84.95,
    "image": "/assets/shop/p/tr-au-009-1.webp",
    "images": [
     "/assets/shop/p/tr-au-009-1.webp",
@@ -2026,11 +1990,12 @@
     "/assets/shop/p/tr-au-014-2.webp",
     "/assets/shop/p/tr-au-014-3.webp"
    ],
-   "stock": "in_stock",
-   "stock_checked": "2026-11-26T09:17+11:00",
+   "stock": "out",
+   "stock_checked": "2026-12-01T09:25+11:00",
    "order_by_email": true,
    "stripe_link": null,
-   "status": "active"
+   "status": "paused",
+   "paused_reason": "out_of_stock"
   },
   {
    "id": "sound-deadening-mat-20-sheets",
@@ -2468,10 +2433,7 @@
    ],
    "group": "Upgrade older cars",
    "fit": "Sound plays through your car radio by FM (87.5–108MHz); suction mount for the dash. No built-in battery",
-   "our_price": 80.95,
-   "regular_price": 93.95,
-   "sale_label": "Launch price",
-   "sale_ends": "2026-11-30",
+   "our_price": 93.95,
    "image": "/assets/shop/p/tr-au-031-1.webp",
    "images": [
     "/assets/shop/p/tr-au-031-1.webp",
@@ -2644,10 +2606,7 @@
    ],
    "group": "4WD, roof & recovery",
    "fit": "Supplier lists 12V vehicles up to 7L petrol or 5.5L diesel",
-   "our_price": 85.95,
-   "regular_price": 98.95,
-   "sale_label": "Launch price",
-   "sale_ends": "2026-11-30",
+   "our_price": 98.95,
    "image": "/assets/shop/p/tr-au-037-1.webp",
    "images": [
     "/assets/shop/p/tr-au-037-1.webp",
@@ -2973,10 +2932,7 @@
     "Wood or charcoal",
     "8.5kg, carry bag"
    ],
-   "our_price": 105.95,
-   "regular_price": 121.95,
-   "sale_label": "Launch price",
-   "sale_ends": "2026-11-30",
+   "our_price": 121.95,
    "image": "/assets/shop/p/tr-bq-005-1.webp",
    "images": [
     "/assets/shop/p/tr-bq-005-1.webp",
@@ -3426,10 +3382,7 @@
     "Steel poles",
     "Mesh windows, carry bag"
    ],
-   "our_price": 176.95,
-   "regular_price": 204.95,
-   "sale_label": "Launch price",
-   "sale_ends": "2026-11-30",
+   "our_price": 204.95,
    "image": "/assets/shop/p/tr-bq-022-1.webp",
    "images": [
     "/assets/shop/p/tr-bq-022-1.webp",
@@ -3645,13 +3598,12 @@
     "/assets/shop/p/tr-bq-030-2.webp",
     "/assets/shop/p/tr-bq-030-3.webp"
    ],
-   "stock": "out",
-   "stock_checked": "2026-11-30T09:25+11:00",
+   "stock": "in_stock",
+   "stock_checked": "2026-12-01T09:26+11:00",
    "order_by_email": true,
    "stripe_link": null,
-   "status": "paused",
+   "status": "active",
    "group": "Camp furniture",
-   "paused_reason": "out_of_stock",
    "replaced_by": "TR-DZ-040028"
   },
   {
@@ -3823,10 +3775,7 @@
     "Battery protection",
     "Wheels, drain plug"
    ],
-   "our_price": 254.95,
-   "regular_price": 294.95,
-   "sale_label": "Launch price",
-   "sale_ends": "2026-11-30",
+   "our_price": 294.95,
    "image": "/assets/shop/p/tr-bq-037-1.webp",
    "images": [
     "/assets/shop/p/tr-bq-037-1.webp",
