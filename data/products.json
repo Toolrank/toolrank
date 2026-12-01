@@ -354,7 +354,7 @@
     "/assets/shop/p/tr-ht-004-3.webp"
    ],
    "stock": "in_stock",
-   "stock_checked": "2026-10-31T01:18+11:00",
+   "stock_checked": "2026-12-02T09:22+11:00",
    "order_by_email": true,
    "stripe_link": null,
    "status": "active"
@@ -501,7 +501,7 @@
     "/assets/shop/p/tr-bc-001-3.webp"
    ],
    "stock": "in_stock",
-   "stock_checked": "2026-11-26T09:17+11:00",
+   "stock_checked": "2026-12-02T09:22+11:00",
    "order_by_email": true,
    "stripe_link": null,
    "status": "active"
@@ -750,7 +750,7 @@
     "/assets/shop/p/tr-gd-001-3.webp"
    ],
    "stock": "in_stock",
-   "stock_checked": "2026-10-31T01:18+11:00",
+   "stock_checked": "2026-12-02T09:22+11:00",
    "order_by_email": true,
    "stripe_link": null,
    "status": "active"
@@ -871,7 +871,7 @@
     "/assets/shop/p/tr-cl-002-3.webp"
    ],
    "stock": "in_stock",
-   "stock_checked": "2026-10-31T01:18+11:00",
+   "stock_checked": "2026-12-02T09:22+11:00",
    "order_by_email": true,
    "stripe_link": null,
    "status": "active"
@@ -993,7 +993,7 @@
     "/assets/shop/p/tr-ws-001-3.webp"
    ],
    "stock": "in_stock",
-   "stock_checked": "2026-11-26T09:17+11:00",
+   "stock_checked": "2026-12-02T09:22+11:00",
    "order_by_email": true,
    "stripe_link": null,
    "status": "active"
@@ -1091,7 +1091,7 @@
     "/assets/shop/p/tr-ws-005-3.webp"
    ],
    "stock": "out",
-   "stock_checked": "2026-11-25T09:18+11:00",
+   "stock_checked": "2026-12-02T09:22+11:00",
    "order_by_email": true,
    "stripe_link": null,
    "status": "paused",
@@ -1142,7 +1142,7 @@
     "/assets/shop/p/tr-mu-002-3.webp"
    ],
    "stock": "in_stock",
-   "stock_checked": "2026-10-31T10:00+11:00",
+   "stock_checked": "2026-12-02T09:22+11:00",
    "order_by_email": true,
    "stripe_link": null,
    "status": "active"
@@ -1167,7 +1167,7 @@
     "/assets/shop/p/tr-mu-003-3.webp"
    ],
    "stock": "in_stock",
-   "stock_checked": "2026-10-31T10:00+11:00",
+   "stock_checked": "2026-12-02T09:22+11:00",
    "order_by_email": true,
    "stripe_link": null,
    "status": "active"
@@ -1363,7 +1363,7 @@
     "/assets/shop/p/tr-ws-006-3.webp"
    ],
    "stock": "in_stock",
-   "stock_checked": "2026-10-31T10:02+11:00",
+   "stock_checked": "2026-12-02T09:22+11:00",
    "order_by_email": true,
    "stripe_link": null,
    "status": "active"
@@ -1581,7 +1581,7 @@
     "/assets/shop/p/tr-ws-015-3.webp"
    ],
    "stock": "in_stock",
-   "stock_checked": "2026-10-31T10:02+11:00",
+   "stock_checked": "2026-12-02T09:22+11:00",
    "order_by_email": true,
    "stripe_link": null,
    "status": "active"
@@ -1777,7 +1777,7 @@
     "/assets/shop/p/tr-au-006-3.webp"
    ],
    "stock": "in_stock",
-   "stock_checked": "2026-10-31T10:22+11:00",
+   "stock_checked": "2026-12-02T09:22+11:00",
    "order_by_email": true,
    "stripe_link": null,
    "status": "active"
@@ -1855,7 +1855,7 @@
     "/assets/shop/p/tr-au-009-3.webp"
    ],
    "stock": "in_stock",
-   "stock_checked": "2026-11-26T09:17+11:00",
+   "stock_checked": "2026-12-02T09:22+11:00",
    "order_by_email": true,
    "stripe_link": null,
    "status": "active"
@@ -2441,7 +2441,7 @@
     "/assets/shop/p/tr-au-031-3.webp"
    ],
    "stock": "in_stock",
-   "stock_checked": "2026-10-31T10:31+11:00",
+   "stock_checked": "2026-12-02T09:22+11:00",
    "order_by_email": true,
    "stripe_link": null,
    "status": "paused",
@@ -2614,7 +2614,7 @@
     "/assets/shop/p/tr-au-037-3.webp"
    ],
    "stock": "in_stock",
-   "stock_checked": "2026-10-31T10:31+11:00",
+   "stock_checked": "2026-12-02T09:22+11:00",
    "order_by_email": true,
    "stripe_link": null,
    "status": "active"
@@ -2940,7 +2940,7 @@
     "/assets/shop/p/tr-bq-005-3.webp"
    ],
    "stock": "in_stock",
-   "stock_checked": "2026-11-01T22:38+11:00",
+   "stock_checked": "2026-12-02T09:22+11:00",
    "order_by_email": true,
    "stripe_link": null,
    "status": "active",
@@ -3390,7 +3390,7 @@
     "/assets/shop/p/tr-bq-022-3.webp"
    ],
    "stock": "in_stock",
-   "stock_checked": "2026-11-01T22:38+11:00",
+   "stock_checked": "2026-12-02T09:22+11:00",
    "order_by_email": true,
    "stripe_link": null,
    "status": "active",
@@ -3783,12 +3783,11 @@
     "/assets/shop/p/tr-bq-037-3.webp"
    ],
    "stock": "in_stock",
-   "stock_checked": "2026-11-23T09:19+11:00",
+   "stock_checked": "2026-12-02T09:22+11:00",
    "order_by_email": true,
    "stripe_link": null,
-   "status": "paused",
-   "group": "Coolers & 12V fridges",
-   "paused_reason": "low_margin"
+   "status": "active",
+   "group": "Coolers & 12V fridges"
   },
   {
    "id": "portable-fridge-freezer-50l",

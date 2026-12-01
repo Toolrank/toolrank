@@ -47,6 +47,12 @@ def sellable(p):
     return (p.get("status") == "active" and isinstance(p.get("our_price"), (int, float)) and p["our_price"] > 0
             and (bool(p.get("stripe_link")) or p.get("order_by_email") is True))
 def money(v): return f"A${v:,.2f}"
+def pdesc(p):
+    """Product meta description: name, price, short description, then the longest true delivery note that keeps it near 160 chars."""
+    d = f'{p["name"]}, {money(p["our_price"])}. {str(p.get("description") or "").strip()}'.strip()
+    for tail in (" Ships from Australia, Sydney metro delivery included.", " Ships from Australia."):
+        if len(d) + len(tail) <= 160: return d + tail
+    return d
 def img(p): return p.get("image") or f"/assets/img/cat-{p['category']}.webp"
 def sydney_today():  # sale dates are Sydney dates (matches worker/checkout.js); CI runs in UTC
     from zoneinfo import ZoneInfo
@@ -381,7 +387,7 @@ def product_page(C, p, prods, preview):
                              "availability": "https://schema.org/InStock" if p.get("stock") == "in_stock" else "https://schema.org/LimitedAvailability",
                              **({"priceValidUntil": p["sale_ends"]} if on_sale(p) else {})}
     ld.append(prod)
-    return doc(C, prods, head(ptitle(p), f'{p["name"]}, {money(p["our_price"])}. {p.get("description") or ""}', f'/shop/p/{p["id"]}/', ld, image=ims[0]), main, preview)
+    return doc(C, prods, head(ptitle(p), pdesc(p), f'/shop/p/{p["id"]}/', ld, image=ims[0]), main, preview)
 
 # ---------- bulk catalogue (data/dsz/cards.json): category/subcategory listings, data chunks, sharded search ----------
 IMGB = DZ.get("img_base", "")
