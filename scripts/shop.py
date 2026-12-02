@@ -446,9 +446,15 @@ def sub_page(C, c, sl, t, lst, prods):
             f'<div class="ph"><h1>{E(t)}</h1><p>{len(lst):,} products in <a href="/shop/{c["id"]}/">{E(c["title"])}</a>.</p></div>' + chips(c, sl)
             + more_grid("cg", lst[:CH], f"/shop-data/s/{c['id']}/{sl}/", CH, len(lst))
             + '<p class="note">Prices in Australian dollars. Prices include delivery to Sydney metro, other areas confirmed before dispatch. <a href="/shop/shipping/">Shipping</a> &middot; <a href="/shop/returns/">Returns</a></p></div></div></div>')
-    ld = [{"@type": "CollectionPage", "name": t, "url": BASE + path}, crumb_ld((c["title"], f'{BASE}/shop/{c["id"]}/'), (t, BASE + path)),
+    lo = min((x[4] for x in lst), default=0)
+    sdesc = (f'Shop {len(lst):,} {t} products in {c["title"]}' + (f', from {money(lo / 100)}' if lo else '')
+             + '. Shipped direct from Australian suppliers, prices include Sydney metro delivery.')
+    stitle = f'{t} online in Australia | ToolRank'
+    if len(stitle) > 60: stitle = f'{t} | {c["title"]} | ToolRank'
+    ld = [{"@type": "CollectionPage", "name": t, "url": BASE + path, "description": sdesc, "inLanguage": "en-AU",
+           "isPartOf": {"@type": "WebSite", "@id": BASE + "/#website", "name": "ToolRank", "url": BASE + "/"}}, crumb_ld((c["title"], f'{BASE}/shop/{c["id"]}/'), (t, BASE + path)),
           {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i, "name": x[1], "url": BASE + purl(x[0])} for i, x in enumerate(lst[:CH], 1)]}]
-    return doc(C, prods, head(f'{t} | {c["title"]} | ToolRank', f'{t}: {len(lst):,} products in {c["title"]}, shipped direct from Australian suppliers.', path, ld,
+    return doc(C, prods, head(stitle, sdesc, path, ld,
                               image=f'/assets/img/cat-{c["id"]}.webp'), main)
 def explore():
     picks = [G[CATR[c["id"]][0]] for c in CATS if dz_has(c["id"]) and not any(p["category"] == c["id"] and sellable(p) for p in PJ["products"])]
