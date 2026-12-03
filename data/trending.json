@@ -1,87 +1,87 @@
 {
- "fetched": "2026-12-02 21:08 UTC",
- "fetched_ts": 1796245708,
- "stars_baseline": "2026-11-25",
+ "fetched": "2026-12-03 22:17 UTC",
+ "fetched_ts": 1796336223,
+ "stars_baseline": "2026-11-26",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 648,
-   "stars": 8374,
+   "gained": 594,
+   "stars": 8457,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 549,
-   "stars": 8085,
+   "gained": 542,
+   "stars": 8141,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 540,
-   "stars": 114027,
+   "gained": 512,
+   "stars": 114104,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 428,
-   "stars": 109527,
+   "gained": 380,
+   "stars": 109565,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "shadcn lint",
    "repo": "shadcn-ui/lint",
-   "gained": 318,
-   "stars": 3816,
+   "gained": 280,
+   "stars": 3817,
    "url": "https://github.com/shadcn-ui/lint"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 218,
-   "stars": 5671,
+   "gained": 198,
+   "stars": 5701,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 148,
-   "stars": 5074,
+   "gained": 142,
+   "stars": 5094,
    "url": "https://github.com/ZJU-REAL/Easel"
+  },
+  {
+   "tool": "agent-memory",
+   "repo": "tigerless-labs/agent-memory",
+   "gained": 90,
+   "stars": 4052,
+   "url": "https://github.com/tigerless-labs/agent-memory"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 55,
-   "stars": 4009,
+   "gained": 60,
+   "stars": 4020,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "vibe-wise",
    "repo": "nykooi1/vibe-wise",
-   "gained": 34,
-   "stars": 4483,
+   "gained": 39,
+   "stars": 4493,
    "url": "https://github.com/nykooi1/vibe-wise"
-  },
-  {
-   "tool": "jevgrep",
-   "repo": "dzhng/jevgrep",
-   "gained": 18,
-   "stars": 3286,
-   "url": "https://github.com/dzhng/jevgrep"
   }
  ],
  "hn": [
   {
    "tool": "Kagi",
-   "stories": 3,
-   "points": 220,
-   "top_title": "Kagi Watch",
-   "top_url": "https://news.ycombinator.com/item?id=50656862"
+   "stories": 2,
+   "points": 111,
+   "top_title": "Kagi Us-East4 Outage",
+   "top_url": "https://news.ycombinator.com/item?id=50733106"
   },
   {
    "tool": "Grok",
@@ -91,9 +91,16 @@
    "top_url": "https://news.ycombinator.com/item?id=50703930"
   },
   {
+   "tool": "Black Forest Labs (FLUX)",
+   "stories": 2,
+   "points": 63,
+   "top_title": "Flux 3.1 Image",
+   "top_url": "https://news.ycombinator.com/item?id=50750293"
+  },
+  {
    "tool": "Claude",
-   "stories": 9,
-   "points": 24,
+   "stories": 7,
+   "points": 22,
    "top_title": "No way to opt out of training currently on Claude.ai?",
    "top_url": "https://news.ycombinator.com/item?id=50673729"
   },
@@ -107,16 +114,23 @@
   {
    "tool": "Perplexity",
    "stories": 2,
-   "points": 6,
+   "points": 11,
    "top_title": "Perplexity defended against an autonomous AI attacker",
    "top_url": "https://news.ycombinator.com/item?id=50732923"
   },
   {
    "tool": "Google AI Studio (Build)",
    "stories": 2,
-   "points": 5,
+   "points": 6,
    "top_title": "Gemini 4 Live",
    "top_url": "https://news.ycombinator.com/item?id=50732911"
+  },
+  {
+   "tool": "Devin",
+   "stories": 2,
+   "points": 5,
+   "top_title": "Devin Gets a GPU",
+   "top_url": "https://news.ycombinator.com/item?id=50733034"
   },
   {
    "tool": "Synthesia",
@@ -131,20 +145,6 @@
    "points": 4,
    "top_title": "Actual things Claude said when we caught it rewriting user instructions.",
    "top_url": "https://news.ycombinator.com/item?id=50714514"
-  },
-  {
-   "tool": "Devin",
-   "stories": 1,
-   "points": 3,
-   "top_title": "Devin Gets a GPU",
-   "top_url": "https://news.ycombinator.com/item?id=50733034"
-  },
-  {
-   "tool": "Photoroom",
-   "stories": 1,
-   "points": 3,
-   "top_title": "From research checkpoint to production-ready endpoint in an hour",
-   "top_url": "https://news.ycombinator.com/item?id=50728379"
   }
  ]
 }

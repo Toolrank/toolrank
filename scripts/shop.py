@@ -170,13 +170,16 @@ def chrome():
     h = (fonts.group(0) if fonts else "") + f'<link rel="stylesheet" href="/assets/shop.css?v={v}"></head><body class="store">'
     return pre, h, tail
 
-def head(title, desc, path, ld, robots="index,follow,max-snippet:-1", image="/assets/img/hero.webp"):
+def head(title, desc, path, ld, robots="index,follow,max-snippet:-1", image="/assets/img/hero.webp", og=None):
+    """og: optional dict of extra Open Graph tags; a "type" key replaces og:type (e.g. product pages)."""
+    og = dict(og or {}); ogt = og.pop("type", "website")
     url = BASE + path
     if len(title) > 60: title = title[:59].rsplit(" ", 1)[0] + "…"
     if len(desc) > 160: desc = desc[:159].rsplit(" ", 1)[0] + "…"
     return (f'<!--SEO--><title>{E(title)}</title><meta name="description" content="{E(desc)}">\n<link rel="canonical" href="{url}"><meta name="robots" content="{robots}">'
-            f'<meta name="theme-color" content="#1b2333"><meta name="color-scheme" content="light"><meta property="og:type" content="website"><meta property="og:site_name" content="ToolRank">'
+            f'<meta name="theme-color" content="#1b2333"><meta name="color-scheme" content="light"><meta property="og:type" content="{ogt}"><meta property="og:site_name" content="ToolRank">'
             f'<meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}{image}">'
+            + "".join(f'<meta property="{k}" content="{E(str(v))}">' for k, v in og.items()) +
             f'<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">'
             f'<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest">\n'
             f'<script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@graph": [store_ld()] + ld}, ensure_ascii=False)}</script><!--/SEO-->')
@@ -387,7 +390,10 @@ def product_page(C, p, prods, preview):
                              "availability": "https://schema.org/InStock" if p.get("stock") == "in_stock" else "https://schema.org/LimitedAvailability",
                              **({"priceValidUntil": p["sale_ends"]} if on_sale(p) else {})}
     ld.append(prod)
-    return doc(C, prods, head(ptitle(p), pdesc(p), f'/shop/p/{p["id"]}/', ld, image=ims[0]), main, preview)
+    og = {"type": "product", "og:image:alt": p["name"]}
+    if ok: og.update({"product:price:amount": f'{p["our_price"]:.2f}', "product:price:currency": "AUD", "product:availability": "in stock" if p.get("stock") == "in_stock" else "available for order",
+                      "product:condition": "new", "product:retailer_item_id": p.get("sku") or p["id"]})
+    return doc(C, prods, head(ptitle(p), pdesc(p), f'/shop/p/{p["id"]}/', ld, image=ims[0], og=og), main, preview)
 
 # ---------- bulk catalogue (data/dsz/cards.json): category/subcategory listings, data chunks, sharded search ----------
 IMGB = DZ.get("img_base", "")
