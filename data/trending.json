@@ -1,77 +1,77 @@
 {
- "fetched": "2026-12-05 00:59 UTC",
- "fetched_ts": 1796432367,
- "stars_baseline": "2026-11-28",
+ "fetched": "2026-12-06 00:06 UTC",
+ "fetched_ts": 1796515619,
+ "stars_baseline": "2026-11-29",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 532,
-   "stars": 114176,
+   "gained": 515,
+   "stars": 114249,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 529,
-   "stars": 8526,
+   "gained": 505,
+   "stars": 8582,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 391,
-   "stars": 8178,
+   "gained": 377,
+   "stars": 8220,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 295,
-   "stars": 109602,
+   "gained": 301,
+   "stars": 109669,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 183,
-   "stars": 5735,
+   "gained": 184,
+   "stars": 5760,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 138,
-   "stars": 5124,
+   "gained": 144,
+   "stars": 5149,
    "url": "https://github.com/ZJU-REAL/Easel"
-  },
-  {
-   "tool": "shadcn lint",
-   "repo": "shadcn-ui/lint",
-   "gained": 107,
-   "stars": 3823,
-   "url": "https://github.com/shadcn-ui/lint"
   },
   {
    "tool": "agent-memory",
    "repo": "tigerless-labs/agent-memory",
-   "gained": 81,
-   "stars": 4047,
+   "gained": 80,
+   "stars": 4049,
    "url": "https://github.com/tigerless-labs/agent-memory"
+  },
+  {
+   "tool": "ReelMimic",
+   "repo": "edenfunf/reelmimic",
+   "gained": 61,
+   "stars": 2058,
+   "url": "https://github.com/edenfunf/reelmimic"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 56,
-   "stars": 4030,
+   "gained": 51,
+   "stars": 4037,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "vibe-wise",
    "repo": "nykooi1/vibe-wise",
-   "gained": 35,
-   "stars": 4497,
+   "gained": 39,
+   "stars": 4503,
    "url": "https://github.com/nykooi1/vibe-wise"
   }
  ],
@@ -79,30 +79,30 @@
   {
    "tool": "Black Forest Labs (FLUX)",
    "stories": 3,
-   "points": 182,
+   "points": 188,
    "top_title": "Flux 3.1 Image",
    "top_url": "https://news.ycombinator.com/item?id=50750293"
   },
   {
    "tool": "Kagi",
    "stories": 2,
-   "points": 113,
+   "points": 114,
    "top_title": "Kagi Us-East4 Outage",
    "top_url": "https://news.ycombinator.com/item?id=50733106"
   },
   {
    "tool": "Grok",
-   "stories": 2,
-   "points": 76,
+   "stories": 3,
+   "points": 80,
    "top_title": "Grok Build Instead of Cursor",
    "top_url": "https://news.ycombinator.com/item?id=50703930"
   },
   {
    "tool": "Claude",
    "stories": 8,
-   "points": 21,
-   "top_title": "No way to opt out of training currently on Claude.ai?",
-   "top_url": "https://news.ycombinator.com/item?id=50673729"
+   "points": 17,
+   "top_title": "Show HN: Claude Wrapped 2026",
+   "top_url": "https://news.ycombinator.com/item?id=50769254"
   },
   {
    "tool": "Perplexity",
