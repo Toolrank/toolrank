@@ -1,77 +1,77 @@
 {
- "fetched": "2026-12-06 00:06 UTC",
- "fetched_ts": 1796515619,
+ "fetched": "2026-12-06 22:22 UTC",
+ "fetched_ts": 1796595747,
  "stars_baseline": "2026-11-29",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 515,
-   "stars": 114249,
+   "gained": 613,
+   "stars": 114347,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 505,
-   "stars": 8582,
+   "gained": 561,
+   "stars": 8638,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 377,
-   "stars": 8220,
+   "gained": 406,
+   "stars": 8249,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 301,
-   "stars": 109669,
+   "gained": 331,
+   "stars": 109699,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 184,
-   "stars": 5760,
+   "gained": 200,
+   "stars": 5776,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 144,
-   "stars": 5149,
+   "gained": 197,
+   "stars": 5202,
    "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
    "tool": "agent-memory",
    "repo": "tigerless-labs/agent-memory",
-   "gained": 80,
-   "stars": 4049,
+   "gained": 82,
+   "stars": 4051,
    "url": "https://github.com/tigerless-labs/agent-memory"
   },
   {
    "tool": "ReelMimic",
    "repo": "edenfunf/reelmimic",
-   "gained": 61,
-   "stars": 2058,
+   "gained": 75,
+   "stars": 2072,
    "url": "https://github.com/edenfunf/reelmimic"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 51,
-   "stars": 4037,
+   "gained": 59,
+   "stars": 4045,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "vibe-wise",
    "repo": "nykooi1/vibe-wise",
-   "gained": 39,
-   "stars": 4503,
+   "gained": 44,
+   "stars": 4508,
    "url": "https://github.com/nykooi1/vibe-wise"
   }
  ],
@@ -79,7 +79,7 @@
   {
    "tool": "Black Forest Labs (FLUX)",
    "stories": 3,
-   "points": 188,
+   "points": 190,
    "top_title": "Flux 3.1 Image",
    "top_url": "https://news.ycombinator.com/item?id=50750293"
   },
@@ -99,8 +99,8 @@
   },
   {
    "tool": "Claude",
-   "stories": 8,
-   "points": 17,
+   "stories": 7,
+   "points": 15,
    "top_title": "Show HN: Claude Wrapped 2026",
    "top_url": "https://news.ycombinator.com/item?id=50769254"
   },
@@ -140,11 +140,11 @@
    "top_url": "https://news.ycombinator.com/item?id=50714514"
   },
   {
-   "tool": "Photoroom",
-   "stories": 1,
+   "tool": "Google AI Mode",
+   "stories": 2,
    "points": 3,
-   "top_title": "From research checkpoint to production-ready endpoint in an hour",
-   "top_url": "https://news.ycombinator.com/item?id=50728379"
+   "top_title": "Insights into Search generative AI and property group performance in Search",
+   "top_url": "https://news.ycombinator.com/item?id=50719123"
   }
  ]
 }

@@ -360,7 +360,29 @@
    "id": "furniture",
    "title": "Furniture",
    "blurb": "Beds, sofas, tables, chairs and outdoor settings.",
-   "alt": "White corduroy lounge sofa in a living room"
+   "alt": "White corduroy lounge sofa in a living room",
+   "guide": [
+    {
+     "h": "Mattress sizes",
+     "p": "Standard Australian sizes: single 92 x 188cm, king single 107 x 203cm, double 137 x 188cm, queen 153 x 203cm, king 183 x 203cm. Match the mattress to your <a href=\"/shop/furniture/beds-bed-frames/\">bed frame</a>. See <a href=\"/shop/furniture/queen-mattress/\">queen</a> and <a href=\"/shop/furniture/king-size-mattress/\">king</a> mattresses.",
+     "links": []
+    },
+    {
+     "h": "Measure first",
+     "p": "Measure the room, doorways and stairs before you order a <a href=\"/shop/furniture/sofas-sofa-beds/\">sofa</a> or <a href=\"/shop/furniture/dining-tables/\">dining table</a>. Allow about 60cm of space per seat at the table.",
+     "links": []
+    },
+    {
+     "h": "Outdoor furniture",
+     "p": "Pick rust-resistant frames such as aluminium or powder-coated steel, and store cushions when not in use. Browse <a href=\"/shop/furniture/outdoor-dining-sets/\">outdoor dining sets</a> and <a href=\"/shop/furniture/outdoor-storage-boxes/\">storage boxes</a>.",
+     "links": []
+    },
+    {
+     "h": "Desk and gaming chairs",
+     "p": "Look for adjustable height, lumbar support and armrests you can move. See <a href=\"/shop/furniture/gaming-chairs/\">gaming chairs</a>.",
+     "links": []
+    }
+   ]
   },
   {
    "id": "home-living",
