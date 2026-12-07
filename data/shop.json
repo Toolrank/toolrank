@@ -394,7 +394,29 @@
    "id": "kitchen",
    "title": "Kitchen",
    "blurb": "Cookware, utensils, small appliances and bins.",
-   "alt": "Cast iron frying pan with lid"
+   "alt": "Cast iron frying pan with lid",
+   "guide": [
+    {
+     "h": "Air fryer size",
+     "p": "As a rough guide, 2 to 4 litres suits one or two people and 5 litres or more suits a family. Check the basket size and wattage before you buy. See <a href=\"/shop/kitchen/air-fryers/\">air fryers</a>.",
+     "links": []
+    },
+    {
+     "h": "Cooktops and ovens",
+     "p": "Induction cooktops only work with pans a magnet sticks to. Hard-wired or gas <a href=\"/shop/kitchen/cooktops-stoves/\">cooktops</a> and <a href=\"/shop/kitchen/ovens/\">ovens</a> must be installed by a licensed electrician or gas fitter; check the cut-out size against your benchtop.",
+     "links": []
+    },
+    {
+     "h": "Kitchen bins",
+     "p": "For a <a href=\"/shop/kitchen/pull-out-bins/\">pull-out bin</a>, measure the inside width and depth of the cupboard first. <a href=\"/shop/kitchen/pedal-bins/\">Pedal bins</a> keep hands free while you cook.",
+     "links": []
+    },
+    {
+     "h": "Knives and pans",
+     "p": "A chef's knife and a small paring knife cover most jobs; hand wash and dry them to keep the edge. Browse <a href=\"/shop/kitchen/kitchen-knives/\">kitchen knives</a> and <a href=\"/shop/kitchen/skillets-frying-pans/\">frying pans</a>.",
+     "links": []
+    }
+   ]
   },
   {
    "id": "bathroom",
