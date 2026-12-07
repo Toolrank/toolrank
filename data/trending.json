@@ -1,77 +1,77 @@
 {
- "fetched": "2026-12-06 22:22 UTC",
- "fetched_ts": 1796595747,
- "stars_baseline": "2026-11-29",
+ "fetched": "2026-12-07 21:57 UTC",
+ "fetched_ts": 1796680646,
+ "stars_baseline": "2026-11-30",
  "repos_tracked": 16,
  "stars": [
   {
-   "tool": "OpenAI Whisper",
-   "repo": "openai/whisper",
-   "gained": 613,
-   "stars": 114347,
-   "url": "https://github.com/openai/whisper"
-  },
-  {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 561,
-   "stars": 8638,
+   "gained": 596,
+   "stars": 8794,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
+  },
+  {
+   "tool": "OpenAI Whisper",
+   "repo": "openai/whisper",
+   "gained": 536,
+   "stars": 114385,
+   "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 406,
-   "stars": 8249,
+   "gained": 367,
+   "stars": 8296,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 331,
-   "stars": 109699,
+   "gained": 297,
+   "stars": 109744,
    "url": "https://github.com/google-gemini/gemini-cli"
-  },
-  {
-   "tool": "scroll-craft",
-   "repo": "nateherkai/scroll-craft",
-   "gained": 200,
-   "stars": 5776,
-   "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 197,
-   "stars": 5202,
+   "gained": 215,
+   "stars": 5251,
    "url": "https://github.com/ZJU-REAL/Easel"
+  },
+  {
+   "tool": "scroll-craft",
+   "repo": "nateherkai/scroll-craft",
+   "gained": 198,
+   "stars": 5801,
+   "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "agent-memory",
    "repo": "tigerless-labs/agent-memory",
-   "gained": 82,
-   "stars": 4051,
+   "gained": 83,
+   "stars": 4053,
    "url": "https://github.com/tigerless-labs/agent-memory"
   },
   {
    "tool": "ReelMimic",
    "repo": "edenfunf/reelmimic",
-   "gained": 75,
-   "stars": 2072,
+   "gained": 74,
+   "stars": 2078,
    "url": "https://github.com/edenfunf/reelmimic"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 59,
-   "stars": 4045,
+   "gained": 66,
+   "stars": 4057,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "vibe-wise",
    "repo": "nykooi1/vibe-wise",
-   "gained": 44,
-   "stars": 4508,
+   "gained": 41,
+   "stars": 4513,
    "url": "https://github.com/nykooi1/vibe-wise"
   }
  ],
@@ -91,16 +91,9 @@
    "top_url": "https://news.ycombinator.com/item?id=50733106"
   },
   {
-   "tool": "Grok",
-   "stories": 3,
-   "points": 80,
-   "top_title": "Grok Build Instead of Cursor",
-   "top_url": "https://news.ycombinator.com/item?id=50703930"
-  },
-  {
    "tool": "Claude",
    "stories": 7,
-   "points": 15,
+   "points": 16,
    "top_title": "Show HN: Claude Wrapped 2026",
    "top_url": "https://news.ycombinator.com/item?id=50769254"
   },
@@ -112,18 +105,25 @@
    "top_url": "https://news.ycombinator.com/item?id=50732923"
   },
   {
-   "tool": "Google AI Studio (Build)",
-   "stories": 3,
-   "points": 8,
-   "top_title": "Gemini 4 Live",
-   "top_url": "https://news.ycombinator.com/item?id=50732911"
-  },
-  {
    "tool": "Devin",
    "stories": 3,
    "points": 7,
    "top_title": "Devin Gets a GPU",
    "top_url": "https://news.ycombinator.com/item?id=50733034"
+  },
+  {
+   "tool": "Google AI Studio (Build)",
+   "stories": 2,
+   "points": 7,
+   "top_title": "Gemini 4 Live",
+   "top_url": "https://news.ycombinator.com/item?id=50732911"
+  },
+  {
+   "tool": "Google AI Mode",
+   "stories": 3,
+   "points": 4,
+   "top_title": "Insights into Search generative AI and property group performance in Search",
+   "top_url": "https://news.ycombinator.com/item?id=50719123"
   },
   {
    "tool": "Synthesia",
@@ -140,11 +140,11 @@
    "top_url": "https://news.ycombinator.com/item?id=50714514"
   },
   {
-   "tool": "Google AI Mode",
-   "stories": 2,
+   "tool": "Grok",
+   "stories": 1,
    "points": 3,
-   "top_title": "Insights into Search generative AI and property group performance in Search",
-   "top_url": "https://news.ycombinator.com/item?id=50719123"
+   "top_title": "Grok Subsidizes PQC Switch",
+   "top_url": "https://news.ycombinator.com/item?id=50769447"
   }
  ]
 }
