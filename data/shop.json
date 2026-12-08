@@ -422,7 +422,29 @@
    "id": "bathroom",
    "title": "Bathroom",
    "blurb": "Vanities, tapware, showers and accessories.",
-   "alt": "Navy striped bath towels by a basin"
+   "alt": "Navy striped bath towels by a basin",
+   "guide": [
+    {
+     "h": "Toilets",
+     "p": "Measure the set-out (wall to the centre of the floor waste) before you buy a <a href=\"/shop/bathroom/toilets/\">toilet</a>. In Australia, plumbing work must be done by a licensed plumber.",
+     "links": []
+    },
+    {
+     "h": "Shower heads",
+     "p": "Check the WELS star rating: more stars means less water. Browse <a href=\"/shop/bathroom/shower-heads-screens/\">shower heads and screens</a>.",
+     "links": []
+    },
+    {
+     "h": "Storage",
+     "p": "Measure the wall space and door swing before choosing <a href=\"/shop/bathroom/bathroom-cabinets-cupboards-storage/\">cabinets</a> or <a href=\"/shop/bathroom/towel-racks-holders/\">towel racks</a>. A <a href=\"/shop/bathroom/bath-caddies/\">bath caddy</a> adds storage with no drilling.",
+     "links": []
+    },
+    {
+     "h": "Mats and towels",
+     "p": "Pick <a href=\"/shop/bathroom/bath-mats-rugs/\">bath mats</a> with a non-slip back for wet floors. See <a href=\"/shop/bathroom/bath-towels-robes/\">towels and robes</a>.",
+     "links": []
+    }
+   ]
   },
   {
    "id": "appliances",
