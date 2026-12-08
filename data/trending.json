@@ -1,78 +1,78 @@
 {
- "fetched": "2026-12-07 21:57 UTC",
- "fetched_ts": 1796680646,
- "stars_baseline": "2026-11-30",
+ "fetched": "2026-12-08 20:28 UTC",
+ "fetched_ts": 1796761724,
+ "stars_baseline": "2026-12-01",
  "repos_tracked": 16,
  "stars": [
   {
+   "tool": "Anatomy",
+   "repo": "wheresryan22/anatomy",
+   "gained": 825,
+   "stars": 30857,
+   "url": "https://github.com/wheresryan22/anatomy"
+  },
+  {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 596,
-   "stars": 8794,
+   "gained": 622,
+   "stars": 8893,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 536,
-   "stars": 114385,
+   "gained": 511,
+   "stars": 114440,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 367,
-   "stars": 8296,
+   "gained": 333,
+   "stars": 8344,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 297,
-   "stars": 109744,
+   "gained": 275,
+   "stars": 109776,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 215,
-   "stars": 5251,
+   "gained": 234,
+   "stars": 5282,
    "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 198,
-   "stars": 5801,
+   "gained": 187,
+   "stars": 5817,
    "url": "https://github.com/nateherkai/scroll-craft"
-  },
-  {
-   "tool": "agent-memory",
-   "repo": "tigerless-labs/agent-memory",
-   "gained": 83,
-   "stars": 4053,
-   "url": "https://github.com/tigerless-labs/agent-memory"
   },
   {
    "tool": "ReelMimic",
    "repo": "edenfunf/reelmimic",
-   "gained": 74,
-   "stars": 2078,
+   "gained": 72,
+   "stars": 2086,
    "url": "https://github.com/edenfunf/reelmimic"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 66,
-   "stars": 4057,
+   "gained": 67,
+   "stars": 4068,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
-   "tool": "vibe-wise",
-   "repo": "nykooi1/vibe-wise",
-   "gained": 41,
-   "stars": 4513,
-   "url": "https://github.com/nykooi1/vibe-wise"
+   "tool": "jevgrep",
+   "repo": "dzhng/jevgrep",
+   "gained": 59,
+   "stars": 3343,
+   "url": "https://github.com/dzhng/jevgrep"
   }
  ],
  "hn": [
@@ -91,16 +91,23 @@
    "top_url": "https://news.ycombinator.com/item?id=50733106"
   },
   {
+   "tool": "Google AI Studio (Build)",
+   "stories": 3,
+   "points": 20,
+   "top_title": "Google doubles API prices for Gemini coding models",
+   "top_url": "https://news.ycombinator.com/item?id=50805511"
+  },
+  {
    "tool": "Claude",
-   "stories": 7,
-   "points": 16,
+   "stories": 8,
+   "points": 17,
    "top_title": "Show HN: Claude Wrapped 2026",
    "top_url": "https://news.ycombinator.com/item?id=50769254"
   },
   {
    "tool": "Perplexity",
-   "stories": 1,
-   "points": 9,
+   "stories": 3,
+   "points": 17,
    "top_title": "Perplexity defended against an autonomous AI attacker",
    "top_url": "https://news.ycombinator.com/item?id=50732923"
   },
@@ -112,32 +119,11 @@
    "top_url": "https://news.ycombinator.com/item?id=50733034"
   },
   {
-   "tool": "Google AI Studio (Build)",
-   "stories": 2,
-   "points": 7,
-   "top_title": "Gemini 4 Live",
-   "top_url": "https://news.ycombinator.com/item?id=50732911"
-  },
-  {
    "tool": "Google AI Mode",
-   "stories": 3,
-   "points": 4,
-   "top_title": "Insights into Search generative AI and property group performance in Search",
-   "top_url": "https://news.ycombinator.com/item?id=50719123"
-  },
-  {
-   "tool": "Synthesia",
-   "stories": 1,
-   "points": 4,
-   "top_title": "Optimizing Video Diffusion Models by Utilizing End-to-End NVFP4 Inference",
-   "top_url": "https://news.ycombinator.com/item?id=50712981"
-  },
-  {
-   "tool": "You.com",
-   "stories": 1,
-   "points": 4,
-   "top_title": "Actual things Claude said when we caught it rewriting user instructions.",
-   "top_url": "https://news.ycombinator.com/item?id=50714514"
+   "stories": 2,
+   "points": 3,
+   "top_title": "Attribution and factuality in Search generative AI features",
+   "top_url": "https://news.ycombinator.com/item?id=50799709"
   },
   {
    "tool": "Grok",
@@ -145,6 +131,20 @@
    "points": 3,
    "top_title": "Grok Subsidizes PQC Switch",
    "top_url": "https://news.ycombinator.com/item?id=50769447"
+  },
+  {
+   "tool": "Photoroom",
+   "stories": 1,
+   "points": 3,
+   "top_title": "From research checkpoint to production-ready endpoint in an hour",
+   "top_url": "https://news.ycombinator.com/item?id=50728379"
+  },
+  {
+   "tool": "Wispr Flow",
+   "stories": 1,
+   "points": 2,
+   "top_title": "Wispr Flow sends desktop app text to the cloud by default (how to turn it off)",
+   "top_url": "https://news.ycombinator.com/item?id=50757077"
   }
  ]
 }
