@@ -1,129 +1,129 @@
 {
- "fetched": "2026-12-08 20:28 UTC",
- "fetched_ts": 1796761724,
- "stars_baseline": "2026-12-01",
+ "fetched": "2026-12-09 21:01 UTC",
+ "fetched_ts": 1796850116,
+ "stars_baseline": "2026-12-02",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 825,
-   "stars": 30857,
+   "gained": 788,
+   "stars": 30988,
    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 622,
-   "stars": 8893,
+   "gained": 604,
+   "stars": 8978,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 511,
-   "stars": 114440,
+   "gained": 393,
+   "stars": 114420,
    "url": "https://github.com/openai/whisper"
-  },
-  {
-   "tool": "geo-sleuth",
-   "repo": "Oldcircle/geo-sleuth",
-   "gained": 333,
-   "stars": 8344,
-   "url": "https://github.com/Oldcircle/geo-sleuth"
-  },
-  {
-   "tool": "Gemini CLI",
-   "repo": "google-gemini/gemini-cli",
-   "gained": 275,
-   "stars": 109776,
-   "url": "https://github.com/google-gemini/gemini-cli"
-  },
-  {
-   "tool": "Easel",
-   "repo": "ZJU-REAL/Easel",
-   "gained": 234,
-   "stars": 5282,
-   "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 187,
-   "stars": 5817,
+   "gained": 391,
+   "stars": 6062,
    "url": "https://github.com/nateherkai/scroll-craft"
+  },
+  {
+   "tool": "Gemini CLI",
+   "repo": "google-gemini/gemini-cli",
+   "gained": 307,
+   "stars": 109834,
+   "url": "https://github.com/google-gemini/gemini-cli"
+  },
+  {
+   "tool": "geo-sleuth",
+   "repo": "Oldcircle/geo-sleuth",
+   "gained": 292,
+   "stars": 8377,
+   "url": "https://github.com/Oldcircle/geo-sleuth"
+  },
+  {
+   "tool": "Easel",
+   "repo": "ZJU-REAL/Easel",
+   "gained": 239,
+   "stars": 5313,
+   "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
    "tool": "ReelMimic",
    "repo": "edenfunf/reelmimic",
-   "gained": 72,
-   "stars": 2086,
+   "gained": 70,
+   "stars": 2092,
    "url": "https://github.com/edenfunf/reelmimic"
+  },
+  {
+   "tool": "jevgrep",
+   "repo": "dzhng/jevgrep",
+   "gained": 68,
+   "stars": 3354,
+   "url": "https://github.com/dzhng/jevgrep"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
    "gained": 67,
-   "stars": 4068,
+   "stars": 4076,
    "url": "https://github.com/Nanako0129/sepia"
-  },
-  {
-   "tool": "jevgrep",
-   "repo": "dzhng/jevgrep",
-   "gained": 59,
-   "stars": 3343,
-   "url": "https://github.com/dzhng/jevgrep"
   }
  ],
  "hn": [
   {
    "tool": "Black Forest Labs (FLUX)",
-   "stories": 3,
-   "points": 190,
+   "stories": 2,
+   "points": 189,
    "top_title": "Flux 3.1 Image",
    "top_url": "https://news.ycombinator.com/item?id=50750293"
   },
   {
-   "tool": "Kagi",
-   "stories": 2,
-   "points": 114,
-   "top_title": "Kagi Us-East4 Outage",
-   "top_url": "https://news.ycombinator.com/item?id=50733106"
+   "tool": "Zed",
+   "stories": 1,
+   "points": 35,
+   "top_title": "GPUI Has Its Own Repository",
+   "top_url": "https://news.ycombinator.com/item?id=50827147"
+  },
+  {
+   "tool": "Claude",
+   "stories": 9,
+   "points": 23,
+   "top_title": "Claude Explore",
+   "top_url": "https://news.ycombinator.com/item?id=50826993"
   },
   {
    "tool": "Google AI Studio (Build)",
    "stories": 3,
-   "points": 20,
+   "points": 18,
    "top_title": "Google doubles API prices for Gemini coding models",
    "top_url": "https://news.ycombinator.com/item?id=50805511"
   },
   {
-   "tool": "Claude",
-   "stories": 8,
-   "points": 17,
-   "top_title": "Show HN: Claude Wrapped 2026",
-   "top_url": "https://news.ycombinator.com/item?id=50769254"
-  },
-  {
    "tool": "Perplexity",
    "stories": 3,
-   "points": 17,
-   "top_title": "Perplexity defended against an autonomous AI attacker",
-   "top_url": "https://news.ycombinator.com/item?id=50732923"
-  },
-  {
-   "tool": "Devin",
-   "stories": 3,
-   "points": 7,
-   "top_title": "Devin Gets a GPU",
-   "top_url": "https://news.ycombinator.com/item?id=50733034"
+   "points": 9,
+   "top_title": "4B Prompt Injection Classifier beats Opus 5.5 on Browsersafe++",
+   "top_url": "https://news.ycombinator.com/item?id=50805472"
   },
   {
    "tool": "Google AI Mode",
-   "stories": 2,
-   "points": 3,
+   "stories": 3,
+   "points": 4,
    "top_title": "Attribution and factuality in Search generative AI features",
    "top_url": "https://news.ycombinator.com/item?id=50799709"
+  },
+  {
+   "tool": "Devin",
+   "stories": 2,
+   "points": 3,
+   "top_title": "Devin Gets a GPU",
+   "top_url": "https://news.ycombinator.com/item?id=50754557"
   },
   {
    "tool": "Grok",
@@ -133,18 +133,18 @@
    "top_url": "https://news.ycombinator.com/item?id=50769447"
   },
   {
-   "tool": "Photoroom",
-   "stories": 1,
-   "points": 3,
-   "top_title": "From research checkpoint to production-ready endpoint in an hour",
-   "top_url": "https://news.ycombinator.com/item?id=50728379"
-  },
-  {
-   "tool": "Wispr Flow",
+   "tool": "Ideogram",
    "stories": 1,
    "points": 2,
-   "top_title": "Wispr Flow sends desktop app text to the cloud by default (how to turn it off)",
-   "top_url": "https://news.ycombinator.com/item?id=50757077"
+   "top_title": "Ideogram 4.6 Dev: Open-Weights Image Editing Model",
+   "top_url": "https://news.ycombinator.com/item?id=50828051"
+  },
+  {
+   "tool": "Krea",
+   "stories": 1,
+   "points": 2,
+   "top_title": "Making Diffusion Go Faster",
+   "top_url": "https://news.ycombinator.com/item?id=50821104"
   }
  ]
 }
