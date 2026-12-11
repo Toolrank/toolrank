@@ -1,108 +1,108 @@
 {
- "fetched": "2026-12-09 21:01 UTC",
- "fetched_ts": 1796850116,
- "stars_baseline": "2026-12-02",
+ "fetched": "2026-12-11 03:30 UTC",
+ "fetched_ts": 1796959823,
+ "stars_baseline": "2026-12-03",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 788,
-   "stars": 30988,
+   "gained": 822,
+   "stars": 31136,
    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 604,
-   "stars": 8978,
+   "gained": 625,
+   "stars": 9082,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
+  },
+  {
+   "tool": "scroll-craft",
+   "repo": "nateherkai/scroll-craft",
+   "gained": 513,
+   "stars": 6214,
+   "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
    "gained": 393,
-   "stars": 114420,
+   "stars": 114497,
    "url": "https://github.com/openai/whisper"
-  },
-  {
-   "tool": "scroll-craft",
-   "repo": "nateherkai/scroll-craft",
-   "gained": 391,
-   "stars": 6062,
-   "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 307,
-   "stars": 109834,
+   "gained": 318,
+   "stars": 109883,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 292,
-   "stars": 8377,
+   "gained": 275,
+   "stars": 8416,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 239,
-   "stars": 5313,
+   "gained": 242,
+   "stars": 5336,
    "url": "https://github.com/ZJU-REAL/Easel"
-  },
-  {
-   "tool": "ReelMimic",
-   "repo": "edenfunf/reelmimic",
-   "gained": 70,
-   "stars": 2092,
-   "url": "https://github.com/edenfunf/reelmimic"
   },
   {
    "tool": "jevgrep",
    "repo": "dzhng/jevgrep",
-   "gained": 68,
-   "stars": 3354,
+   "gained": 72,
+   "stars": 3360,
    "url": "https://github.com/dzhng/jevgrep"
+  },
+  {
+   "tool": "ReelMimic",
+   "repo": "edenfunf/reelmimic",
+   "gained": 72,
+   "stars": 2102,
+   "url": "https://github.com/edenfunf/reelmimic"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 67,
-   "stars": 4076,
+   "gained": 59,
+   "stars": 4079,
    "url": "https://github.com/Nanako0129/sepia"
   }
  ],
  "hn": [
   {
-   "tool": "Black Forest Labs (FLUX)",
-   "stories": 2,
-   "points": 189,
-   "top_title": "Flux 3.1 Image",
-   "top_url": "https://news.ycombinator.com/item?id=50750293"
-  },
-  {
    "tool": "Zed",
    "stories": 1,
-   "points": 35,
+   "points": 295,
    "top_title": "GPUI Has Its Own Repository",
    "top_url": "https://news.ycombinator.com/item?id=50827147"
   },
   {
    "tool": "Claude",
-   "stories": 9,
-   "points": 23,
-   "top_title": "Claude Explore",
-   "top_url": "https://news.ycombinator.com/item?id=50826993"
+   "stories": 11,
+   "points": 124,
+   "top_title": "The Last Boring Slide",
+   "top_url": "https://news.ycombinator.com/item?id=50829626"
   },
   {
    "tool": "Google AI Studio (Build)",
    "stories": 3,
-   "points": 18,
+   "points": 19,
    "top_title": "Google doubles API prices for Gemini coding models",
    "top_url": "https://news.ycombinator.com/item?id=50805511"
+  },
+  {
+   "tool": "Ideogram",
+   "stories": 3,
+   "points": 9,
+   "top_title": "Ideogram – First open-weight image model for precise edits",
+   "top_url": "https://news.ycombinator.com/item?id=50836589"
   },
   {
    "tool": "Perplexity",
@@ -119,11 +119,11 @@
    "top_url": "https://news.ycombinator.com/item?id=50799709"
   },
   {
-   "tool": "Devin",
+   "tool": "Black Forest Labs (FLUX)",
    "stories": 2,
    "points": 3,
-   "top_title": "Devin Gets a GPU",
-   "top_url": "https://news.ycombinator.com/item?id=50754557"
+   "top_title": "Flux 3.1 Video",
+   "top_url": "https://news.ycombinator.com/item?id=50839581"
   },
   {
    "tool": "Grok",
@@ -133,11 +133,11 @@
    "top_url": "https://news.ycombinator.com/item?id=50769447"
   },
   {
-   "tool": "Ideogram",
+   "tool": "Midjourney",
    "stories": 1,
-   "points": 2,
-   "top_title": "Ideogram 4.6 Dev: Open-Weights Image Editing Model",
-   "top_url": "https://news.ycombinator.com/item?id=50828051"
+   "points": 3,
+   "top_title": "Midjourney V9",
+   "top_url": "https://news.ycombinator.com/item?id=50840929"
   },
   {
    "tool": "Krea",
