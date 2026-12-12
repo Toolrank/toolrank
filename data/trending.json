@@ -1,101 +1,101 @@
 {
- "fetched": "2026-12-11 03:30 UTC",
- "fetched_ts": 1796959823,
- "stars_baseline": "2026-12-03",
+ "fetched": "2026-12-12 11:08 UTC",
+ "fetched_ts": 1797073698,
+ "stars_baseline": "2026-12-05",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 822,
-   "stars": 31136,
+   "gained": 850,
+   "stars": 31280,
    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 625,
-   "stars": 9082,
+   "gained": 632,
+   "stars": 9158,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 513,
-   "stars": 6214,
+   "gained": 545,
+   "stars": 6280,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 393,
-   "stars": 114497,
+   "gained": 406,
+   "stars": 114582,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 318,
-   "stars": 109883,
+   "gained": 307,
+   "stars": 109909,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 275,
-   "stars": 8416,
+   "gained": 277,
+   "stars": 8455,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 242,
-   "stars": 5336,
+   "gained": 241,
+   "stars": 5365,
    "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
    "tool": "jevgrep",
    "repo": "dzhng/jevgrep",
-   "gained": 72,
-   "stars": 3360,
+   "gained": 78,
+   "stars": 3364,
    "url": "https://github.com/dzhng/jevgrep"
-  },
-  {
-   "tool": "ReelMimic",
-   "repo": "edenfunf/reelmimic",
-   "gained": 72,
-   "stars": 2102,
-   "url": "https://github.com/edenfunf/reelmimic"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 59,
-   "stars": 4079,
+   "gained": 58,
+   "stars": 4088,
    "url": "https://github.com/Nanako0129/sepia"
+  },
+  {
+   "tool": "vibe-wise",
+   "repo": "nykooi1/vibe-wise",
+   "gained": 40,
+   "stars": 4537,
+   "url": "https://github.com/nykooi1/vibe-wise"
   }
  ],
  "hn": [
   {
    "tool": "Zed",
    "stories": 1,
-   "points": 295,
+   "points": 297,
    "top_title": "GPUI Has Its Own Repository",
    "top_url": "https://news.ycombinator.com/item?id=50827147"
   },
   {
    "tool": "Claude",
-   "stories": 11,
-   "points": 124,
+   "stories": 6,
+   "points": 114,
    "top_title": "The Last Boring Slide",
    "top_url": "https://news.ycombinator.com/item?id=50829626"
   },
   {
    "tool": "Google AI Studio (Build)",
-   "stories": 3,
-   "points": 19,
-   "top_title": "Google doubles API prices for Gemini coding models",
-   "top_url": "https://news.ycombinator.com/item?id=50805511"
+   "stories": 4,
+   "points": 56,
+   "top_title": "Google raises Gemini 4 prices by 25%",
+   "top_url": "https://news.ycombinator.com/item?id=50858149"
   },
   {
    "tool": "Ideogram",
@@ -113,24 +113,10 @@
   },
   {
    "tool": "Google AI Mode",
-   "stories": 3,
-   "points": 4,
-   "top_title": "Attribution and factuality in Search generative AI features",
-   "top_url": "https://news.ycombinator.com/item?id=50799709"
-  },
-  {
-   "tool": "Black Forest Labs (FLUX)",
-   "stories": 2,
-   "points": 3,
-   "top_title": "Flux 3.1 Video",
-   "top_url": "https://news.ycombinator.com/item?id=50839581"
-  },
-  {
-   "tool": "Grok",
-   "stories": 1,
-   "points": 3,
-   "top_title": "Grok Subsidizes PQC Switch",
-   "top_url": "https://news.ycombinator.com/item?id=50769447"
+   "stories": 4,
+   "points": 7,
+   "top_title": "Google: Is the Market Closed?",
+   "top_url": "https://news.ycombinator.com/item?id=50859618"
   },
   {
    "tool": "Midjourney",
@@ -138,6 +124,20 @@
    "points": 3,
    "top_title": "Midjourney V9",
    "top_url": "https://news.ycombinator.com/item?id=50840929"
+  },
+  {
+   "tool": "Warp",
+   "stories": 1,
+   "points": 2,
+   "top_title": "Open Factory Spec: an open specification for defining software factories as code",
+   "top_url": "https://news.ycombinator.com/item?id=50854230"
+  },
+  {
+   "tool": "Black Forest Labs (FLUX)",
+   "stories": 1,
+   "points": 2,
+   "top_title": "Flux 3.1 Video",
+   "top_url": "https://news.ycombinator.com/item?id=50839581"
   },
   {
    "tool": "Krea",
