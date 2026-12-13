@@ -1,77 +1,77 @@
 {
- "fetched": "2026-12-12 11:08 UTC",
- "fetched_ts": 1797073698,
- "stars_baseline": "2026-12-05",
+ "fetched": "2026-12-13 17:45 UTC",
+ "fetched_ts": 1797183936,
+ "stars_baseline": "2026-12-06",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 850,
-   "stars": 31280,
+   "gained": 765,
+   "stars": 31402,
    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 632,
-   "stars": 9158,
+   "gained": 594,
+   "stars": 9232,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 545,
-   "stars": 6280,
+   "gained": 566,
+   "stars": 6342,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 406,
-   "stars": 114582,
+   "gained": 300,
+   "stars": 114647,
    "url": "https://github.com/openai/whisper"
-  },
-  {
-   "tool": "Gemini CLI",
-   "repo": "google-gemini/gemini-cli",
-   "gained": 307,
-   "stars": 109909,
-   "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 277,
-   "stars": 8455,
+   "gained": 257,
+   "stars": 8506,
    "url": "https://github.com/Oldcircle/geo-sleuth"
+  },
+  {
+   "tool": "Gemini CLI",
+   "repo": "google-gemini/gemini-cli",
+   "gained": 242,
+   "stars": 109941,
+   "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 241,
-   "stars": 5365,
+   "gained": 179,
+   "stars": 5381,
    "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
    "tool": "jevgrep",
    "repo": "dzhng/jevgrep",
-   "gained": 78,
-   "stars": 3364,
+   "gained": 86,
+   "stars": 3375,
    "url": "https://github.com/dzhng/jevgrep"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 58,
-   "stars": 4088,
+   "gained": 46,
+   "stars": 4091,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "vibe-wise",
    "repo": "nykooi1/vibe-wise",
-   "gained": 40,
-   "stars": 4537,
+   "gained": 34,
+   "stars": 4542,
    "url": "https://github.com/nykooi1/vibe-wise"
   }
  ],
@@ -85,15 +85,15 @@
   },
   {
    "tool": "Claude",
-   "stories": 6,
-   "points": 114,
+   "stories": 9,
+   "points": 144,
    "top_title": "The Last Boring Slide",
    "top_url": "https://news.ycombinator.com/item?id=50829626"
   },
   {
    "tool": "Google AI Studio (Build)",
    "stories": 4,
-   "points": 56,
+   "points": 57,
    "top_title": "Google raises Gemini 4 prices by 25%",
    "top_url": "https://news.ycombinator.com/item?id=50858149"
   },
@@ -113,17 +113,31 @@
   },
   {
    "tool": "Google AI Mode",
-   "stories": 4,
-   "points": 7,
+   "stories": 3,
+   "points": 6,
    "top_title": "Google: Is the Market Closed?",
    "top_url": "https://news.ycombinator.com/item?id=50859618"
   },
   {
+   "tool": "Kagi",
+   "stories": 2,
+   "points": 5,
+   "top_title": "One Assistant to rule them all",
+   "top_url": "https://news.ycombinator.com/item?id=50873555"
+  },
+  {
    "tool": "Midjourney",
    "stories": 1,
-   "points": 3,
+   "points": 4,
    "top_title": "Midjourney V9",
    "top_url": "https://news.ycombinator.com/item?id=50840929"
+  },
+  {
+   "tool": "Ahrefs",
+   "stories": 1,
+   "points": 4,
+   "top_title": "How to Get Cited by ChatGPT (Based on Ahrefs Data)",
+   "top_url": "https://news.ycombinator.com/item?id=50871227"
   },
   {
    "tool": "Warp",
@@ -131,20 +145,6 @@
    "points": 2,
    "top_title": "Open Factory Spec: an open specification for defining software factories as code",
    "top_url": "https://news.ycombinator.com/item?id=50854230"
-  },
-  {
-   "tool": "Black Forest Labs (FLUX)",
-   "stories": 1,
-   "points": 2,
-   "top_title": "Flux 3.1 Video",
-   "top_url": "https://news.ycombinator.com/item?id=50839581"
-  },
-  {
-   "tool": "Krea",
-   "stories": 1,
-   "points": 2,
-   "top_title": "Making Diffusion Go Faster",
-   "top_url": "https://news.ycombinator.com/item?id=50821104"
   }
  ]
 }
