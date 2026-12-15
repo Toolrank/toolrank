@@ -1,76 +1,76 @@
 {
- "fetched": "2026-12-13 17:45 UTC",
- "fetched_ts": 1797183936,
- "stars_baseline": "2026-12-06",
+ "fetched": "2026-12-15 05:10 UTC",
+ "fetched_ts": 1797311437,
+ "stars_baseline": "2026-12-08",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 765,
-   "stars": 31402,
+   "gained": 658,
+   "stars": 31515,
    "url": "https://github.com/wheresryan22/anatomy"
-  },
-  {
-   "tool": "logo-design-skill",
-   "repo": "kaankiziltug/logo-design-skill",
-   "gained": 594,
-   "stars": 9232,
-   "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 566,
-   "stars": 6342,
+   "gained": 592,
+   "stars": 6409,
    "url": "https://github.com/nateherkai/scroll-craft"
+  },
+  {
+   "tool": "logo-design-skill",
+   "repo": "kaankiziltug/logo-design-skill",
+   "gained": 425,
+   "stars": 9318,
+   "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 300,
-   "stars": 114647,
+   "gained": 322,
+   "stars": 114762,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 257,
-   "stars": 8506,
+   "gained": 207,
+   "stars": 8551,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 242,
-   "stars": 109941,
+   "gained": 206,
+   "stars": 109982,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 179,
-   "stars": 5381,
+   "gained": 123,
+   "stars": 5405,
    "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
    "tool": "jevgrep",
    "repo": "dzhng/jevgrep",
-   "gained": 86,
-   "stars": 3375,
+   "gained": 36,
+   "stars": 3379,
    "url": "https://github.com/dzhng/jevgrep"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 46,
-   "stars": 4091,
+   "gained": 31,
+   "stars": 4099,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "vibe-wise",
    "repo": "nykooi1/vibe-wise",
-   "gained": 34,
+   "gained": 27,
    "stars": 4542,
    "url": "https://github.com/nykooi1/vibe-wise"
   }
@@ -85,10 +85,17 @@
   },
   {
    "tool": "Claude",
-   "stories": 9,
-   "points": 144,
+   "stories": 10,
+   "points": 151,
    "top_title": "The Last Boring Slide",
    "top_url": "https://news.ycombinator.com/item?id=50829626"
+  },
+  {
+   "tool": "Grok",
+   "stories": 1,
+   "points": 69,
+   "top_title": "3M open-weight models, and what's inside one",
+   "top_url": "https://news.ycombinator.com/item?id=50893372"
   },
   {
    "tool": "Google AI Studio (Build)",
@@ -106,24 +113,24 @@
   },
   {
    "tool": "Perplexity",
-   "stories": 3,
-   "points": 9,
+   "stories": 2,
+   "points": 7,
    "top_title": "4B Prompt Injection Classifier beats Opus 5.5 on Browsersafe++",
    "top_url": "https://news.ycombinator.com/item?id=50805472"
   },
   {
-   "tool": "Google AI Mode",
-   "stories": 3,
-   "points": 6,
-   "top_title": "Google: Is the Market Closed?",
-   "top_url": "https://news.ycombinator.com/item?id=50859618"
-  },
-  {
    "tool": "Kagi",
    "stories": 2,
-   "points": 5,
+   "points": 6,
    "top_title": "One Assistant to rule them all",
    "top_url": "https://news.ycombinator.com/item?id=50873555"
+  },
+  {
+   "tool": "Google AI Mode",
+   "stories": 2,
+   "points": 4,
+   "top_title": "Google: Is the Market Closed?",
+   "top_url": "https://news.ycombinator.com/item?id=50859618"
   },
   {
    "tool": "Midjourney",
@@ -138,13 +145,6 @@
    "points": 4,
    "top_title": "How to Get Cited by ChatGPT (Based on Ahrefs Data)",
    "top_url": "https://news.ycombinator.com/item?id=50871227"
-  },
-  {
-   "tool": "Warp",
-   "stories": 1,
-   "points": 2,
-   "top_title": "Open Factory Spec: an open specification for defining software factories as code",
-   "top_url": "https://news.ycombinator.com/item?id=50854230"
   }
  ]
 }
