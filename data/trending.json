@@ -1,78 +1,78 @@
 {
- "fetched": "2026-12-15 05:10 UTC",
- "fetched_ts": 1797311437,
- "stars_baseline": "2026-12-08",
+ "fetched": "2026-12-16 01:13 UTC",
+ "fetched_ts": 1797383595,
+ "stars_baseline": "2026-12-09",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 658,
-   "stars": 31515,
+   "gained": 589,
+   "stars": 31577,
    "url": "https://github.com/wheresryan22/anatomy"
-  },
-  {
-   "tool": "scroll-craft",
-   "repo": "nateherkai/scroll-craft",
-   "gained": 592,
-   "stars": 6409,
-   "url": "https://github.com/nateherkai/scroll-craft"
-  },
-  {
-   "tool": "logo-design-skill",
-   "repo": "kaankiziltug/logo-design-skill",
-   "gained": 425,
-   "stars": 9318,
-   "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 322,
-   "stars": 114762,
+   "gained": 425,
+   "stars": 114845,
    "url": "https://github.com/openai/whisper"
+  },
+  {
+   "tool": "logo-design-skill",
+   "repo": "kaankiziltug/logo-design-skill",
+   "gained": 413,
+   "stars": 9391,
+   "url": "https://github.com/kaankiziltug/logo-design-skill"
+  },
+  {
+   "tool": "scroll-craft",
+   "repo": "nateherkai/scroll-craft",
+   "gained": 386,
+   "stars": 6448,
+   "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 207,
-   "stars": 8551,
+   "gained": 223,
+   "stars": 8600,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 206,
-   "stars": 109982,
+   "gained": 173,
+   "stars": 110007,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 123,
-   "stars": 5405,
+   "gained": 103,
+   "stars": 5416,
    "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
    "tool": "jevgrep",
    "repo": "dzhng/jevgrep",
-   "gained": 36,
+   "gained": 25,
    "stars": 3379,
    "url": "https://github.com/dzhng/jevgrep"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 31,
-   "stars": 4099,
+   "gained": 25,
+   "stars": 4101,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
-   "tool": "vibe-wise",
-   "repo": "nykooi1/vibe-wise",
-   "gained": 27,
-   "stars": 4542,
-   "url": "https://github.com/nykooi1/vibe-wise"
+   "tool": "shadcn lint",
+   "repo": "shadcn-ui/lint",
+   "gained": 21,
+   "stars": 3861,
+   "url": "https://github.com/shadcn-ui/lint"
   }
  ],
  "hn": [
@@ -85,22 +85,29 @@
   },
   {
    "tool": "Claude",
-   "stories": 10,
-   "points": 151,
+   "stories": 9,
+   "points": 150,
    "top_title": "The Last Boring Slide",
    "top_url": "https://news.ycombinator.com/item?id=50829626"
   },
   {
+   "tool": "Perplexity",
+   "stories": 2,
+   "points": 92,
+   "top_title": "Browser in the Agent API",
+   "top_url": "https://news.ycombinator.com/item?id=50905922"
+  },
+  {
    "tool": "Grok",
-   "stories": 1,
-   "points": 69,
+   "stories": 3,
+   "points": 91,
    "top_title": "3M open-weight models, and what's inside one",
    "top_url": "https://news.ycombinator.com/item?id=50893372"
   },
   {
    "tool": "Google AI Studio (Build)",
-   "stories": 4,
-   "points": 57,
+   "stories": 3,
+   "points": 44,
    "top_title": "Google raises Gemini 4 prices by 25%",
    "top_url": "https://news.ycombinator.com/item?id=50858149"
   },
@@ -112,16 +119,9 @@
    "top_url": "https://news.ycombinator.com/item?id=50836589"
   },
   {
-   "tool": "Perplexity",
-   "stories": 2,
-   "points": 7,
-   "top_title": "4B Prompt Injection Classifier beats Opus 5.5 on Browsersafe++",
-   "top_url": "https://news.ycombinator.com/item?id=50805472"
-  },
-  {
    "tool": "Kagi",
-   "stories": 2,
-   "points": 6,
+   "stories": 3,
+   "points": 7,
    "top_title": "One Assistant to rule them all",
    "top_url": "https://news.ycombinator.com/item?id=50873555"
   },
