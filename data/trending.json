@@ -1,99 +1,99 @@
 {
- "fetched": "2026-12-16 21:45 UTC",
- "fetched_ts": 1797457516,
+ "fetched": "2026-12-17 21:14 UTC",
+ "fetched_ts": 1797542084,
  "stars_baseline": "2026-12-09",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 666,
-   "stars": 31654,
+   "gained": 751,
+   "stars": 31739,
    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 500,
-   "stars": 114920,
+   "gained": 572,
+   "stars": 114992,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 483,
-   "stars": 9461,
+   "gained": 555,
+   "stars": 9533,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 423,
-   "stars": 6485,
+   "gained": 451,
+   "stars": 6513,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 278,
-   "stars": 8655,
+   "gained": 328,
+   "stars": 8705,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 209,
-   "stars": 110043,
+   "gained": 210,
+   "stars": 110044,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 119,
-   "stars": 5432,
+   "gained": 135,
+   "stars": 5448,
    "url": "https://github.com/ZJU-REAL/Easel"
-  },
-  {
-   "tool": "Sepia",
-   "repo": "Nanako0129/sepia",
-   "gained": 27,
-   "stars": 4103,
-   "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "shadcn lint",
    "repo": "shadcn-ui/lint",
-   "gained": 26,
-   "stars": 3866,
+   "gained": 32,
+   "stars": 3872,
    "url": "https://github.com/shadcn-ui/lint"
+  },
+  {
+   "tool": "Sepia",
+   "repo": "Nanako0129/sepia",
+   "gained": 31,
+   "stars": 4107,
+   "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "jevgrep",
    "repo": "dzhng/jevgrep",
-   "gained": 26,
-   "stars": 3380,
+   "gained": 28,
+   "stars": 3382,
    "url": "https://github.com/dzhng/jevgrep"
   }
  ],
  "hn": [
   {
-   "tool": "Claude",
-   "stories": 7,
-   "points": 130,
-   "top_title": "The Last Boring Slide",
-   "top_url": "https://news.ycombinator.com/item?id=50829626"
+   "tool": "OpenCode",
+   "stories": 2,
+   "points": 722,
+   "top_title": "Goodbye Electron: Native desktop and web on Rune",
+   "top_url": "https://news.ycombinator.com/item?id=50936753"
   },
   {
    "tool": "Grok",
    "stories": 4,
-   "points": 101,
+   "points": 106,
    "top_title": "3M open-weight models, and what's inside one",
    "top_url": "https://news.ycombinator.com/item?id=50893372"
   },
   {
    "tool": "Perplexity",
-   "stories": 1,
-   "points": 98,
+   "stories": 4,
+   "points": 103,
    "top_title": "Browser in the Agent API",
    "top_url": "https://news.ycombinator.com/item?id=50905922"
   },
@@ -105,11 +105,11 @@
    "top_url": "https://news.ycombinator.com/item?id=50858149"
   },
   {
-   "tool": "OpenCode",
-   "stories": 1,
-   "points": 9,
-   "top_title": "OpenCode – Degraded Performance",
-   "top_url": "https://news.ycombinator.com/item?id=50926021"
+   "tool": "Claude",
+   "stories": 5,
+   "points": 39,
+   "top_title": "SciFi Book Awards Browser",
+   "top_url": "https://news.ycombinator.com/item?id=50872955"
   },
   {
    "tool": "Kagi",
@@ -119,18 +119,18 @@
    "top_url": "https://news.ycombinator.com/item?id=50873555"
   },
   {
-   "tool": "Ideogram",
-   "stories": 2,
-   "points": 6,
-   "top_title": "Ideogram – First open-weight image model for precise edits",
-   "top_url": "https://news.ycombinator.com/item?id=50836589"
-  },
-  {
-   "tool": "Midjourney",
+   "tool": "Krea",
    "stories": 1,
    "points": 4,
-   "top_title": "Midjourney V9",
-   "top_url": "https://news.ycombinator.com/item?id=50840929"
+   "top_title": "Making Diffusion Go Faster",
+   "top_url": "https://news.ycombinator.com/item?id=50924749"
+  },
+  {
+   "tool": "Raycast",
+   "stories": 1,
+   "points": 4,
+   "top_title": "Raycast Agents",
+   "top_url": "https://news.ycombinator.com/item?id=50938090"
   },
   {
    "tool": "Ahrefs",
