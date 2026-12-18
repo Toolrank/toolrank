@@ -1,77 +1,77 @@
 {
- "fetched": "2026-12-17 21:14 UTC",
- "fetched_ts": 1797542084,
- "stars_baseline": "2026-12-09",
+ "fetched": "2026-12-18 18:55 UTC",
+ "fetched_ts": 1797620159,
+ "stars_baseline": "2026-12-11",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 751,
-   "stars": 31739,
+   "gained": 664,
+   "stars": 31800,
    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 572,
-   "stars": 114992,
+   "gained": 570,
+   "stars": 115067,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 555,
-   "stars": 9533,
+   "gained": 516,
+   "stars": 9598,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 451,
-   "stars": 6513,
+   "gained": 329,
+   "stars": 6543,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 328,
-   "stars": 8705,
+   "gained": 307,
+   "stars": 8723,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 210,
-   "stars": 110044,
+   "gained": 174,
+   "stars": 110057,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 135,
-   "stars": 5448,
+   "gained": 124,
+   "stars": 5460,
    "url": "https://github.com/ZJU-REAL/Easel"
-  },
-  {
-   "tool": "shadcn lint",
-   "repo": "shadcn-ui/lint",
-   "gained": 32,
-   "stars": 3872,
-   "url": "https://github.com/shadcn-ui/lint"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 31,
-   "stars": 4107,
+   "gained": 33,
+   "stars": 4112,
    "url": "https://github.com/Nanako0129/sepia"
+  },
+  {
+   "tool": "shadcn lint",
+   "repo": "shadcn-ui/lint",
+   "gained": 30,
+   "stars": 3874,
+   "url": "https://github.com/shadcn-ui/lint"
   },
   {
    "tool": "jevgrep",
    "repo": "dzhng/jevgrep",
-   "gained": 28,
-   "stars": 3382,
+   "gained": 23,
+   "stars": 3383,
    "url": "https://github.com/dzhng/jevgrep"
   }
  ],
@@ -79,28 +79,21 @@
   {
    "tool": "OpenCode",
    "stories": 2,
-   "points": 722,
+   "points": 1038,
    "top_title": "Goodbye Electron: Native desktop and web on Rune",
    "top_url": "https://news.ycombinator.com/item?id=50936753"
   },
   {
-   "tool": "Grok",
-   "stories": 4,
-   "points": 106,
-   "top_title": "3M open-weight models, and what's inside one",
-   "top_url": "https://news.ycombinator.com/item?id=50893372"
-  },
-  {
    "tool": "Perplexity",
-   "stories": 4,
-   "points": 103,
+   "stories": 7,
+   "points": 111,
    "top_title": "Browser in the Agent API",
    "top_url": "https://news.ycombinator.com/item?id=50905922"
   },
   {
    "tool": "Google AI Studio (Build)",
    "stories": 2,
-   "points": 41,
+   "points": 55,
    "top_title": "Google raises Gemini 4 prices by 25%",
    "top_url": "https://news.ycombinator.com/item?id=50858149"
   },
@@ -119,6 +112,13 @@
    "top_url": "https://news.ycombinator.com/item?id=50873555"
   },
   {
+   "tool": "Raycast",
+   "stories": 2,
+   "points": 5,
+   "top_title": "Raycast Agents",
+   "top_url": "https://news.ycombinator.com/item?id=50938090"
+  },
+  {
    "tool": "Krea",
    "stories": 1,
    "points": 4,
@@ -126,18 +126,18 @@
    "top_url": "https://news.ycombinator.com/item?id=50924749"
   },
   {
-   "tool": "Raycast",
-   "stories": 1,
-   "points": 4,
-   "top_title": "Raycast Agents",
-   "top_url": "https://news.ycombinator.com/item?id=50938090"
-  },
-  {
    "tool": "Ahrefs",
    "stories": 1,
    "points": 4,
    "top_title": "How to Get Cited by ChatGPT (Based on Ahrefs Data)",
    "top_url": "https://news.ycombinator.com/item?id=50871227"
+  },
+  {
+   "tool": "Grok",
+   "stories": 2,
+   "points": 3,
+   "top_title": "Reinventing the SDLC Around Superintelligence",
+   "top_url": "https://news.ycombinator.com/item?id=50905340"
   },
   {
    "tool": "Cline",
