@@ -1,122 +1,122 @@
 {
- "fetched": "2026-12-18 18:55 UTC",
- "fetched_ts": 1797620159,
- "stars_baseline": "2026-12-11",
+ "fetched": "2026-12-19 18:27 UTC",
+ "fetched_ts": 1797704866,
+ "stars_baseline": "2026-12-12",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 664,
-   "stars": 31800,
+   "gained": 636,
+   "stars": 31916,
    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 570,
-   "stars": 115067,
+   "gained": 562,
+   "stars": 115144,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 516,
-   "stars": 9598,
+   "gained": 501,
+   "stars": 9659,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 329,
-   "stars": 6543,
+   "gained": 293,
+   "stars": 6573,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 307,
-   "stars": 8723,
+   "gained": 291,
+   "stars": 8746,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
    "gained": 174,
-   "stars": 110057,
+   "stars": 110083,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 124,
-   "stars": 5460,
+   "gained": 106,
+   "stars": 5471,
    "url": "https://github.com/ZJU-REAL/Easel"
+  },
+  {
+   "tool": "ReelMimic",
+   "repo": "edenfunf/reelmimic",
+   "gained": 32,
+   "stars": 2094,
+   "url": "https://github.com/edenfunf/reelmimic"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 33,
-   "stars": 4112,
+   "gained": 29,
+   "stars": 4117,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "shadcn lint",
    "repo": "shadcn-ui/lint",
-   "gained": 30,
-   "stars": 3874,
+   "gained": 26,
+   "stars": 3875,
    "url": "https://github.com/shadcn-ui/lint"
-  },
-  {
-   "tool": "jevgrep",
-   "repo": "dzhng/jevgrep",
-   "gained": 23,
-   "stars": 3383,
-   "url": "https://github.com/dzhng/jevgrep"
   }
  ],
  "hn": [
   {
    "tool": "OpenCode",
    "stories": 2,
-   "points": 1038,
+   "points": 1064,
    "top_title": "Goodbye Electron: Native desktop and web on Rune",
    "top_url": "https://news.ycombinator.com/item?id=50936753"
   },
   {
    "tool": "Perplexity",
-   "stories": 7,
-   "points": 111,
+   "stories": 8,
+   "points": 114,
    "top_title": "Browser in the Agent API",
    "top_url": "https://news.ycombinator.com/item?id=50905922"
   },
   {
-   "tool": "Google AI Studio (Build)",
-   "stories": 2,
-   "points": 55,
-   "top_title": "Google raises Gemini 4 prices by 25%",
-   "top_url": "https://news.ycombinator.com/item?id=50858149"
-  },
-  {
    "tool": "Claude",
-   "stories": 5,
-   "points": 39,
+   "stories": 3,
+   "points": 32,
    "top_title": "SciFi Book Awards Browser",
    "top_url": "https://news.ycombinator.com/item?id=50872955"
   },
   {
-   "tool": "Kagi",
-   "stories": 3,
-   "points": 7,
-   "top_title": "One Assistant to rule them all",
-   "top_url": "https://news.ycombinator.com/item?id=50873555"
+   "tool": "Google AI Studio (Build)",
+   "stories": 1,
+   "points": 16,
+   "top_title": "Gemini Helium",
+   "top_url": "https://news.ycombinator.com/item?id=50953138"
   },
   {
    "tool": "Raycast",
-   "stories": 2,
-   "points": 5,
+   "stories": 3,
+   "points": 7,
    "top_title": "Raycast Agents",
    "top_url": "https://news.ycombinator.com/item?id=50938090"
+  },
+  {
+   "tool": "Kagi",
+   "stories": 2,
+   "points": 5,
+   "top_title": "One Assistant to rule them all",
+   "top_url": "https://news.ycombinator.com/item?id=50873555"
   },
   {
    "tool": "Krea",
