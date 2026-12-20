@@ -1,22 +1,4 @@
 {
- "2026-11-17": {
-  "Nanako0129/sepia": 3866,
-  "Oldcircle/geo-sleuth": 7208,
-  "RooCodeInc/Roo-Code": 24237,
-  "ZJU-REAL/Easel": 4749,
-  "dzhng/jevgrep": 3241,
-  "edenfunf/reelmimic": 2028,
-  "google-gemini/gemini-cli": 108901,
-  "kaankiziltug/logo-design-skill": 7177,
-  "microsoft/agent-framework": 14727,
-  "nateherkai/scroll-craft": 5194,
-  "nykooi1/vibe-wise": 4408,
-  "openai/whisper": 113088,
-  "shadcn-ui/lint": 3366,
-  "software-mansion-labs/goldie": 2609,
-  "tigerless-labs/agent-memory": 4323,
-  "xzf-thu/VoiceMem": 2902
- },
  "2026-11-18": {
   "Nanako0129/sepia": 3889,
   "Oldcircle/geo-sleuth": 7240,
@@ -524,6 +506,24 @@
   "software-mansion-labs/goldie": 2634,
   "tigerless-labs/agent-memory": 2948,
   "wheresryan22/anatomy": 31916,
+  "xzf-thu/VoiceMem": 2784
+ },
+ "2026-12-20": {
+  "Nanako0129/sepia": 4123,
+  "Oldcircle/geo-sleuth": 8769,
+  "RooCodeInc/Roo-Code": 24219,
+  "ZJU-REAL/Easel": 5492,
+  "dzhng/jevgrep": 3385,
+  "edenfunf/reelmimic": 2106,
+  "google-gemini/gemini-cli": 110140,
+  "kaankiziltug/logo-design-skill": 9712,
+  "nateherkai/scroll-craft": 6599,
+  "nykooi1/vibe-wise": 4547,
+  "openai/whisper": 115211,
+  "shadcn-ui/lint": 3876,
+  "software-mansion-labs/goldie": 2636,
+  "tigerless-labs/agent-memory": 2965,
+  "wheresryan22/anatomy": 32053,
   "xzf-thu/VoiceMem": 2784
  }
 }

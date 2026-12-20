@@ -1,77 +1,77 @@
 {
- "fetched": "2026-12-19 18:27 UTC",
- "fetched_ts": 1797704866,
- "stars_baseline": "2026-12-12",
+ "fetched": "2026-12-20 22:24 UTC",
+ "fetched_ts": 1797805498,
+ "stars_baseline": "2026-12-13",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 636,
-   "stars": 31916,
+   "gained": 651,
+   "stars": 32053,
    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 562,
-   "stars": 115144,
+   "gained": 564,
+   "stars": 115211,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 501,
-   "stars": 9659,
+   "gained": 480,
+   "stars": 9712,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
-  },
-  {
-   "tool": "scroll-craft",
-   "repo": "nateherkai/scroll-craft",
-   "gained": 293,
-   "stars": 6573,
-   "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 291,
-   "stars": 8746,
+   "gained": 263,
+   "stars": 8769,
    "url": "https://github.com/Oldcircle/geo-sleuth"
+  },
+  {
+   "tool": "scroll-craft",
+   "repo": "nateherkai/scroll-craft",
+   "gained": 257,
+   "stars": 6599,
+   "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 174,
-   "stars": 110083,
+   "gained": 199,
+   "stars": 110140,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 106,
-   "stars": 5471,
+   "gained": 111,
+   "stars": 5492,
    "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
    "tool": "ReelMimic",
    "repo": "edenfunf/reelmimic",
-   "gained": 32,
-   "stars": 2094,
+   "gained": 33,
+   "stars": 2106,
    "url": "https://github.com/edenfunf/reelmimic"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 29,
-   "stars": 4117,
+   "gained": 32,
+   "stars": 4123,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "shadcn lint",
    "repo": "shadcn-ui/lint",
-   "gained": 26,
-   "stars": 3875,
+   "gained": 23,
+   "stars": 3876,
    "url": "https://github.com/shadcn-ui/lint"
   }
  ],
@@ -79,7 +79,7 @@
   {
    "tool": "OpenCode",
    "stories": 2,
-   "points": 1064,
+   "points": 1069,
    "top_title": "Goodbye Electron: Native desktop and web on Rune",
    "top_url": "https://news.ycombinator.com/item?id=50936753"
   },
@@ -91,11 +91,11 @@
    "top_url": "https://news.ycombinator.com/item?id=50905922"
   },
   {
-   "tool": "Claude",
+   "tool": "Grok",
    "stories": 3,
-   "points": 32,
-   "top_title": "SciFi Book Awards Browser",
-   "top_url": "https://news.ycombinator.com/item?id=50872955"
+   "points": 97,
+   "top_title": "3M open-weight models, and what's inside one",
+   "top_url": "https://news.ycombinator.com/item?id=50893372"
   },
   {
    "tool": "Google AI Studio (Build)",
@@ -105,18 +105,18 @@
    "top_url": "https://news.ycombinator.com/item?id=50953138"
   },
   {
+   "tool": "Claude",
+   "stories": 2,
+   "points": 10,
+   "top_title": "Poking around OpenAI's math repo, I found an unannounced \"Theorem G\"",
+   "top_url": "https://news.ycombinator.com/item?id=50885196"
+  },
+  {
    "tool": "Raycast",
    "stories": 3,
    "points": 7,
    "top_title": "Raycast Agents",
    "top_url": "https://news.ycombinator.com/item?id=50938090"
-  },
-  {
-   "tool": "Kagi",
-   "stories": 2,
-   "points": 5,
-   "top_title": "One Assistant to rule them all",
-   "top_url": "https://news.ycombinator.com/item?id=50873555"
   },
   {
    "tool": "Krea",
@@ -126,25 +126,25 @@
    "top_url": "https://news.ycombinator.com/item?id=50924749"
   },
   {
-   "tool": "Ahrefs",
-   "stories": 1,
-   "points": 4,
-   "top_title": "How to Get Cited by ChatGPT (Based on Ahrefs Data)",
-   "top_url": "https://news.ycombinator.com/item?id=50871227"
-  },
-  {
-   "tool": "Grok",
-   "stories": 2,
-   "points": 3,
-   "top_title": "Reinventing the SDLC Around Superintelligence",
-   "top_url": "https://news.ycombinator.com/item?id=50905340"
-  },
-  {
    "tool": "Cline",
    "stories": 1,
    "points": 3,
    "top_title": "Cline Is Joining Replit",
    "top_url": "https://news.ycombinator.com/item?id=50922907"
+  },
+  {
+   "tool": "ComfyUI",
+   "stories": 1,
+   "points": 3,
+   "top_title": "Comfy Tatami: Open-Weight PBR Material Estimation, Free for Commercial Use",
+   "top_url": "https://news.ycombinator.com/item?id=50939378"
+  },
+  {
+   "tool": "Replit",
+   "stories": 1,
+   "points": 2,
+   "top_title": "Orchestrating MicroVMs at Scale",
+   "top_url": "https://news.ycombinator.com/item?id=50926977"
   }
  ]
 }
