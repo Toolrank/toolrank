@@ -1,77 +1,77 @@
 {
- "fetched": "2026-12-20 22:24 UTC",
- "fetched_ts": 1797805498,
+ "fetched": "2026-12-21 18:58 UTC",
+ "fetched_ts": 1797879538,
  "stars_baseline": "2026-12-13",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 651,
-   "stars": 32053,
+   "gained": 873,
+   "stars": 32275,
    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 564,
-   "stars": 115211,
+   "gained": 618,
+   "stars": 115265,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 480,
-   "stars": 9712,
+   "gained": 543,
+   "stars": 9775,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 263,
-   "stars": 8769,
+   "gained": 300,
+   "stars": 8806,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 257,
-   "stars": 6599,
+   "gained": 266,
+   "stars": 6608,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 199,
-   "stars": 110140,
+   "gained": 219,
+   "stars": 110160,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 111,
-   "stars": 5492,
+   "gained": 138,
+   "stars": 5519,
    "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
    "tool": "ReelMimic",
    "repo": "edenfunf/reelmimic",
-   "gained": 33,
-   "stars": 2106,
+   "gained": 42,
+   "stars": 2115,
    "url": "https://github.com/edenfunf/reelmimic"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 32,
-   "stars": 4123,
+   "gained": 35,
+   "stars": 4126,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "shadcn lint",
    "repo": "shadcn-ui/lint",
-   "gained": 23,
-   "stars": 3876,
+   "gained": 25,
+   "stars": 3878,
    "url": "https://github.com/shadcn-ui/lint"
   }
  ],
@@ -79,7 +79,7 @@
   {
    "tool": "OpenCode",
    "stories": 2,
-   "points": 1069,
+   "points": 1072,
    "top_title": "Goodbye Electron: Native desktop and web on Rune",
    "top_url": "https://news.ycombinator.com/item?id=50936753"
   },
@@ -91,25 +91,11 @@
    "top_url": "https://news.ycombinator.com/item?id=50905922"
   },
   {
-   "tool": "Grok",
-   "stories": 3,
-   "points": 97,
-   "top_title": "3M open-weight models, and what's inside one",
-   "top_url": "https://news.ycombinator.com/item?id=50893372"
-  },
-  {
    "tool": "Google AI Studio (Build)",
    "stories": 1,
    "points": 16,
    "top_title": "Gemini Helium",
    "top_url": "https://news.ycombinator.com/item?id=50953138"
-  },
-  {
-   "tool": "Claude",
-   "stories": 2,
-   "points": 10,
-   "top_title": "Poking around OpenAI's math repo, I found an unannounced \"Theorem G\"",
-   "top_url": "https://news.ycombinator.com/item?id=50885196"
   },
   {
    "tool": "Raycast",
@@ -124,6 +110,20 @@
    "points": 4,
    "top_title": "Making Diffusion Go Faster",
    "top_url": "https://news.ycombinator.com/item?id=50924749"
+  },
+  {
+   "tool": "Grok",
+   "stories": 2,
+   "points": 3,
+   "top_title": "Reinventing the SDLC Around Superintelligence",
+   "top_url": "https://news.ycombinator.com/item?id=50905340"
+  },
+  {
+   "tool": "Claude",
+   "stories": 1,
+   "points": 3,
+   "top_title": "Show HN: Two browser games designed by a 3-year-old and a 5-year-old",
+   "top_url": "https://news.ycombinator.com/item?id=50980895"
   },
   {
    "tool": "Cline",
