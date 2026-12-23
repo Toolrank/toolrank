@@ -1,86 +1,86 @@
 {
- "fetched": "2026-12-22 16:47 UTC",
- "fetched_ts": 1797958059,
- "stars_baseline": "2026-12-15",
+ "fetched": "2026-12-23 17:18 UTC",
+ "fetched_ts": 1798046332,
+ "stars_baseline": "2026-12-16",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 1066,
-   "stars": 32581,
+   "gained": 1178,
+   "stars": 32832,
    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 576,
-   "stars": 115338,
+   "gained": 484,
+   "stars": 115404,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 515,
-   "stars": 9833,
+   "gained": 430,
+   "stars": 9891,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 277,
-   "stars": 8828,
+   "gained": 198,
+   "stars": 8853,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 225,
-   "stars": 6634,
+   "gained": 186,
+   "stars": 6671,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 208,
-   "stars": 110190,
+   "gained": 163,
+   "stars": 110206,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 133,
-   "stars": 5538,
+   "gained": 131,
+   "stars": 5563,
    "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
    "tool": "ReelMimic",
    "repo": "edenfunf/reelmimic",
-   "gained": 39,
-   "stars": 2118,
+   "gained": 56,
+   "stars": 2130,
    "url": "https://github.com/edenfunf/reelmimic"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 33,
-   "stars": 4132,
+   "gained": 38,
+   "stars": 4141,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "shadcn lint",
    "repo": "shadcn-ui/lint",
-   "gained": 23,
-   "stars": 3879,
+   "gained": 14,
+   "stars": 3880,
    "url": "https://github.com/shadcn-ui/lint"
   }
  ],
  "hn": [
   {
    "tool": "Claude",
-   "stories": 3,
-   "points": 2652,
-   "top_title": "\"I can't give you that tokenizer\"",
+   "stories": 4,
+   "points": 2911,
+   "top_title": "“I can't give you that tokenizer”",
    "top_url": "https://news.ycombinator.com/item?id=50999227"
   },
   {
@@ -99,10 +99,17 @@
   },
   {
    "tool": "Google AI Studio (Build)",
-   "stories": 1,
-   "points": 16,
+   "stories": 2,
+   "points": 17,
    "top_title": "Gemini Helium",
    "top_url": "https://news.ycombinator.com/item?id=50953138"
+  },
+  {
+   "tool": "Google AI Mode",
+   "stories": 1,
+   "points": 13,
+   "top_title": "Google Doodle Is Dead",
+   "top_url": "https://news.ycombinator.com/item?id=51019982"
   },
   {
    "tool": "Raycast",
@@ -110,6 +117,13 @@
    "points": 7,
    "top_title": "Raycast Agents",
    "top_url": "https://news.ycombinator.com/item?id=50938090"
+  },
+  {
+   "tool": "Lovable",
+   "stories": 1,
+   "points": 6,
+   "top_title": "Build iPhone and Android Apps with Lovable",
+   "top_url": "https://news.ycombinator.com/item?id=51013979"
   },
   {
    "tool": "Krea",
@@ -131,20 +145,6 @@
    "points": 3,
    "top_title": "Comfy Tatami: Open-Weight PBR Material Estimation, Free for Commercial Use",
    "top_url": "https://news.ycombinator.com/item?id=50939378"
-  },
-  {
-   "tool": "Replit",
-   "stories": 1,
-   "points": 2,
-   "top_title": "Orchestrating MicroVMs at Scale",
-   "top_url": "https://news.ycombinator.com/item?id=50926977"
-  },
-  {
-   "tool": "Higgsfield",
-   "stories": 1,
-   "points": 2,
-   "top_title": "Higgsfield Anime Studio: Short Story to Anime Video",
-   "top_url": "https://news.ycombinator.com/item?id=51000878"
   }
  ]
 }
