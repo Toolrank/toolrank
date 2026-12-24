@@ -1,101 +1,101 @@
 {
- "fetched": "2026-12-23 17:18 UTC",
- "fetched_ts": 1798046332,
- "stars_baseline": "2026-12-16",
+ "fetched": "2026-12-24 17:45 UTC",
+ "fetched_ts": 1798134359,
+ "stars_baseline": "2026-12-17",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 1178,
-   "stars": 32832,
+   "gained": 1256,
+   "stars": 32995,
    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 484,
-   "stars": 115404,
+   "gained": 471,
+   "stars": 115463,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 430,
-   "stars": 9891,
+   "gained": 401,
+   "stars": 9934,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 198,
-   "stars": 8853,
+   "gained": 227,
+   "stars": 8932,
    "url": "https://github.com/Oldcircle/geo-sleuth"
-  },
-  {
-   "tool": "scroll-craft",
-   "repo": "nateherkai/scroll-craft",
-   "gained": 186,
-   "stars": 6671,
-   "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 163,
-   "stars": 110206,
+   "gained": 186,
+   "stars": 110230,
    "url": "https://github.com/google-gemini/gemini-cli"
+  },
+  {
+   "tool": "scroll-craft",
+   "repo": "nateherkai/scroll-craft",
+   "gained": 181,
+   "stars": 6694,
+   "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 131,
-   "stars": 5563,
+   "gained": 148,
+   "stars": 5596,
    "url": "https://github.com/ZJU-REAL/Easel"
-  },
-  {
-   "tool": "ReelMimic",
-   "repo": "edenfunf/reelmimic",
-   "gained": 56,
-   "stars": 2130,
-   "url": "https://github.com/edenfunf/reelmimic"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 38,
-   "stars": 4141,
+   "gained": 39,
+   "stars": 4146,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
-   "tool": "shadcn lint",
-   "repo": "shadcn-ui/lint",
+   "tool": "ReelMimic",
+   "repo": "edenfunf/reelmimic",
    "gained": 14,
-   "stars": 3880,
-   "url": "https://github.com/shadcn-ui/lint"
+   "stars": 2091,
+   "url": "https://github.com/edenfunf/reelmimic"
+  },
+  {
+   "tool": "jevgrep",
+   "repo": "dzhng/jevgrep",
+   "gained": 12,
+   "stars": 3394,
+   "url": "https://github.com/dzhng/jevgrep"
   }
  ],
  "hn": [
   {
    "tool": "Claude",
-   "stories": 4,
-   "points": 2911,
+   "stories": 7,
+   "points": 2949,
    "top_title": "“I can't give you that tokenizer”",
    "top_url": "https://news.ycombinator.com/item?id=50999227"
   },
   {
-   "tool": "OpenCode",
+   "tool": "Devin",
    "stories": 2,
-   "points": 1074,
-   "top_title": "Goodbye Electron: Native desktop and web on Rune",
-   "top_url": "https://news.ycombinator.com/item?id=50936753"
+   "points": 476,
+   "top_title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+   "top_url": "https://news.ycombinator.com/item?id=51030851"
   },
   {
    "tool": "Perplexity",
-   "stories": 8,
-   "points": 17,
-   "top_title": "The emerging computer architecture of intelligence",
-   "top_url": "https://news.ycombinator.com/item?id=50962233"
+   "stories": 7,
+   "points": 104,
+   "top_title": "Perplexity for Engineering",
+   "top_url": "https://news.ycombinator.com/item?id=51028620"
   },
   {
    "tool": "Google AI Studio (Build)",
@@ -106,17 +106,10 @@
   },
   {
    "tool": "Google AI Mode",
-   "stories": 1,
-   "points": 13,
+   "stories": 2,
+   "points": 14,
    "top_title": "Google Doodle Is Dead",
    "top_url": "https://news.ycombinator.com/item?id=51019982"
-  },
-  {
-   "tool": "Raycast",
-   "stories": 3,
-   "points": 7,
-   "top_title": "Raycast Agents",
-   "top_url": "https://news.ycombinator.com/item?id=50938090"
   },
   {
    "tool": "Lovable",
@@ -126,25 +119,32 @@
    "top_url": "https://news.ycombinator.com/item?id=51013979"
   },
   {
-   "tool": "Krea",
-   "stories": 1,
-   "points": 4,
-   "top_title": "Making Diffusion Go Faster",
-   "top_url": "https://news.ycombinator.com/item?id=50924749"
+   "tool": "Raycast",
+   "stories": 2,
+   "points": 3,
+   "top_title": "Raycast Agents",
+   "top_url": "https://news.ycombinator.com/item?id=50957658"
   },
   {
-   "tool": "Cline",
-   "stories": 1,
-   "points": 3,
-   "top_title": "Cline Is Joining Replit",
-   "top_url": "https://news.ycombinator.com/item?id=50922907"
+   "tool": "CodeRabbit",
+   "stories": 2,
+   "points": 2,
+   "top_title": "What It Takes to Watch 10k Open Source Packages Around the Clock",
+   "top_url": "https://news.ycombinator.com/item?id=51039917"
   },
   {
-   "tool": "ComfyUI",
+   "tool": "Stability AI",
    "stories": 1,
-   "points": 3,
-   "top_title": "Comfy Tatami: Open-Weight PBR Material Estimation, Free for Commercial Use",
-   "top_url": "https://news.ycombinator.com/item?id=50939378"
+   "points": 2,
+   "top_title": "Stable Audio Signature Models: make an audio model yours",
+   "top_url": "https://news.ycombinator.com/item?id=51028428"
+  },
+  {
+   "tool": "Photoroom",
+   "stories": 1,
+   "points": 2,
+   "top_title": "MiniMax H3 video inference from 30 s to 2.7 s, end to end",
+   "top_url": "https://news.ycombinator.com/item?id=51010842"
   }
  ]
 }
