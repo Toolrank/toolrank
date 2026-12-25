@@ -1,108 +1,101 @@
 {
- "fetched": "2026-12-24 17:45 UTC",
- "fetched_ts": 1798134359,
- "stars_baseline": "2026-12-17",
+ "fetched": "2026-12-25 17:46 UTC",
+ "fetched_ts": 1798220819,
+ "stars_baseline": "2026-12-18",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 1256,
-   "stars": 32995,
+   "gained": 1299,
+   "stars": 33099,
    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 471,
-   "stars": 115463,
+   "gained": 497,
+   "stars": 115564,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 401,
-   "stars": 9934,
+   "gained": 391,
+   "stars": 9989,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 227,
-   "stars": 8932,
+   "gained": 268,
+   "stars": 8991,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 186,
-   "stars": 110230,
+   "gained": 205,
+   "stars": 110262,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 181,
-   "stars": 6694,
+   "gained": 183,
+   "stars": 6726,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 148,
-   "stars": 5596,
+   "gained": 154,
+   "stars": 5614,
    "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
    "gained": 39,
-   "stars": 4146,
+   "stars": 4151,
    "url": "https://github.com/Nanako0129/sepia"
-  },
-  {
-   "tool": "ReelMimic",
-   "repo": "edenfunf/reelmimic",
-   "gained": 14,
-   "stars": 2091,
-   "url": "https://github.com/edenfunf/reelmimic"
   },
   {
    "tool": "jevgrep",
    "repo": "dzhng/jevgrep",
-   "gained": 12,
-   "stars": 3394,
+   "gained": 15,
+   "stars": 3398,
    "url": "https://github.com/dzhng/jevgrep"
+  },
+  {
+   "tool": "shadcn lint",
+   "repo": "shadcn-ui/lint",
+   "gained": 13,
+   "stars": 3887,
+   "url": "https://github.com/shadcn-ui/lint"
   }
  ],
  "hn": [
   {
    "tool": "Claude",
-   "stories": 7,
-   "points": 2949,
+   "stories": 8,
+   "points": 2966,
    "top_title": "“I can't give you that tokenizer”",
    "top_url": "https://news.ycombinator.com/item?id=50999227"
   },
   {
    "tool": "Devin",
-   "stories": 2,
-   "points": 476,
+   "stories": 1,
+   "points": 555,
    "top_title": "Neon vs. Opus: we measured what benchmarks can't tell you",
    "top_url": "https://news.ycombinator.com/item?id=51030851"
   },
   {
    "tool": "Perplexity",
-   "stories": 7,
-   "points": 104,
+   "stories": 5,
+   "points": 134,
    "top_title": "Perplexity for Engineering",
    "top_url": "https://news.ycombinator.com/item?id=51028620"
-  },
-  {
-   "tool": "Google AI Studio (Build)",
-   "stories": 2,
-   "points": 17,
-   "top_title": "Gemini Helium",
-   "top_url": "https://news.ycombinator.com/item?id=50953138"
   },
   {
    "tool": "Google AI Mode",
@@ -119,20 +112,6 @@
    "top_url": "https://news.ycombinator.com/item?id=51013979"
   },
   {
-   "tool": "Raycast",
-   "stories": 2,
-   "points": 3,
-   "top_title": "Raycast Agents",
-   "top_url": "https://news.ycombinator.com/item?id=50957658"
-  },
-  {
-   "tool": "CodeRabbit",
-   "stories": 2,
-   "points": 2,
-   "top_title": "What It Takes to Watch 10k Open Source Packages Around the Clock",
-   "top_url": "https://news.ycombinator.com/item?id=51039917"
-  },
-  {
    "tool": "Stability AI",
    "stories": 1,
    "points": 2,
@@ -145,6 +124,27 @@
    "points": 2,
    "top_title": "MiniMax H3 video inference from 30 s to 2.7 s, end to end",
    "top_url": "https://news.ycombinator.com/item?id=51010842"
+  },
+  {
+   "tool": "Higgsfield",
+   "stories": 1,
+   "points": 2,
+   "top_title": "Higgsfield Anime Studio: Short Story to Anime Video",
+   "top_url": "https://news.ycombinator.com/item?id=51000878"
+  },
+  {
+   "tool": "Zapier",
+   "stories": 1,
+   "points": 2,
+   "top_title": "Claude Opus 5.6 – Business Workfows – Detailed Test Report (Zapier)",
+   "top_url": "https://news.ycombinator.com/item?id=51001848"
+  },
+  {
+   "tool": "Raycast",
+   "stories": 1,
+   "points": 2,
+   "top_title": "Raycast Agents",
+   "top_url": "https://news.ycombinator.com/item?id=50957658"
   }
  ]
 }
