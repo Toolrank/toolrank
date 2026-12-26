@@ -1,99 +1,99 @@
 {
- "fetched": "2026-12-25 17:46 UTC",
- "fetched_ts": 1798220819,
- "stars_baseline": "2026-12-18",
+ "fetched": "2026-12-26 16:26 UTC",
+ "fetched_ts": 1798302376,
+ "stars_baseline": "2026-12-19",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 1299,
-   "stars": 33099,
+   "gained": 1258,
+   "stars": 33174,
    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 497,
-   "stars": 115564,
+   "gained": 579,
+   "stars": 115723,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 391,
-   "stars": 9989,
+   "gained": 383,
+   "stars": 10042,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 268,
-   "stars": 8991,
+   "gained": 295,
+   "stars": 9041,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 205,
-   "stars": 110262,
+   "gained": 201,
+   "stars": 110284,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 183,
-   "stars": 6726,
+   "gained": 165,
+   "stars": 6738,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 154,
-   "stars": 5614,
+   "gained": 160,
+   "stars": 5631,
    "url": "https://github.com/ZJU-REAL/Easel"
+  },
+  {
+   "tool": "agent-memory",
+   "repo": "tigerless-labs/agent-memory",
+   "gained": 74,
+   "stars": 3022,
+   "url": "https://github.com/tigerless-labs/agent-memory"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 39,
-   "stars": 4151,
+   "gained": 37,
+   "stars": 4154,
    "url": "https://github.com/Nanako0129/sepia"
-  },
-  {
-   "tool": "jevgrep",
-   "repo": "dzhng/jevgrep",
-   "gained": 15,
-   "stars": 3398,
-   "url": "https://github.com/dzhng/jevgrep"
   },
   {
    "tool": "shadcn lint",
    "repo": "shadcn-ui/lint",
-   "gained": 13,
-   "stars": 3887,
+   "gained": 17,
+   "stars": 3892,
    "url": "https://github.com/shadcn-ui/lint"
   }
  ],
  "hn": [
   {
    "tool": "Claude",
-   "stories": 8,
-   "points": 2966,
+   "stories": 10,
+   "points": 2974,
    "top_title": "“I can't give you that tokenizer”",
    "top_url": "https://news.ycombinator.com/item?id=50999227"
   },
   {
    "tool": "Devin",
    "stories": 1,
-   "points": 555,
+   "points": 568,
    "top_title": "Neon vs. Opus: we measured what benchmarks can't tell you",
    "top_url": "https://news.ycombinator.com/item?id=51030851"
   },
   {
    "tool": "Perplexity",
-   "stories": 5,
-   "points": 134,
+   "stories": 4,
+   "points": 156,
    "top_title": "Perplexity for Engineering",
    "top_url": "https://news.ycombinator.com/item?id=51028620"
   },
@@ -110,6 +110,13 @@
    "points": 6,
    "top_title": "Build iPhone and Android Apps with Lovable",
    "top_url": "https://news.ycombinator.com/item?id=51013979"
+  },
+  {
+   "tool": "OpenHands",
+   "stories": 2,
+   "points": 3,
+   "top_title": "Openhands Joins Micro1",
+   "top_url": "https://news.ycombinator.com/item?id=51053918"
   },
   {
    "tool": "Stability AI",
@@ -138,13 +145,6 @@
    "points": 2,
    "top_title": "Claude Opus 5.6 – Business Workfows – Detailed Test Report (Zapier)",
    "top_url": "https://news.ycombinator.com/item?id=51001848"
-  },
-  {
-   "tool": "Raycast",
-   "stories": 1,
-   "points": 2,
-   "top_title": "Raycast Agents",
-   "top_url": "https://news.ycombinator.com/item?id=50957658"
   }
  ]
 }
