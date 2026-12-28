@@ -1,77 +1,77 @@
 {
- "fetched": "2026-12-27 14:40 UTC",
- "fetched_ts": 1798382434,
- "stars_baseline": "2026-12-20",
+ "fetched": "2026-12-28 17:51 UTC",
+ "fetched_ts": 1798480267,
+ "stars_baseline": "2026-12-21",
  "repos_tracked": 16,
  "stars": [
   {
-   "tool": "Anatomy",
-   "repo": "wheresryan22/anatomy",
-   "gained": 1195,
-   "stars": 33248,
-   "url": "https://github.com/wheresryan22/anatomy"
-  },
-  {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 787,
-   "stars": 115998,
+   "gained": 1396,
+   "stars": 116661,
    "url": "https://github.com/openai/whisper"
+  },
+  {
+   "tool": "Anatomy",
+   "repo": "wheresryan22/anatomy",
+   "gained": 1080,
+   "stars": 33355,
+   "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 370,
-   "stars": 10082,
+   "gained": 403,
+   "stars": 10178,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 329,
-   "stars": 9098,
+   "gained": 340,
+   "stars": 9146,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 164,
-   "stars": 110304,
+   "gained": 190,
+   "stars": 110350,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 157,
-   "stars": 6756,
+   "gained": 167,
+   "stars": 6775,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 151,
-   "stars": 5643,
+   "gained": 139,
+   "stars": 5658,
    "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
    "tool": "agent-memory",
    "repo": "tigerless-labs/agent-memory",
-   "gained": 87,
-   "stars": 3052,
+   "gained": 90,
+   "stars": 3074,
    "url": "https://github.com/tigerless-labs/agent-memory"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 32,
-   "stars": 4155,
+   "gained": 35,
+   "stars": 4161,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "shadcn lint",
    "repo": "shadcn-ui/lint",
    "gained": 17,
-   "stars": 3893,
+   "stars": 3895,
    "url": "https://github.com/shadcn-ui/lint"
   }
  ],
@@ -79,14 +79,14 @@
   {
    "tool": "Claude",
    "stories": 10,
-   "points": 2977,
+   "points": 2981,
    "top_title": "“I can't give you that tokenizer”",
    "top_url": "https://news.ycombinator.com/item?id=50999227"
   },
   {
    "tool": "Devin",
    "stories": 1,
-   "points": 571,
+   "points": 572,
    "top_title": "Neon vs. Opus: we measured what benchmarks can't tell you",
    "top_url": "https://news.ycombinator.com/item?id=51030851"
   },
