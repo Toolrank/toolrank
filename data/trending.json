@@ -1,88 +1,81 @@
 {
- "fetched": "2026-12-28 17:51 UTC",
- "fetched_ts": 1798480267,
- "stars_baseline": "2026-12-21",
+ "fetched": "2026-12-29 18:03 UTC",
+ "fetched_ts": 1798567386,
+ "stars_baseline": "2026-12-22",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 1396,
-   "stars": 116661,
+   "gained": 1483,
+   "stars": 116821,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 1080,
-   "stars": 33355,
+   "gained": 875,
+   "stars": 33456,
    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 403,
-   "stars": 10178,
+   "gained": 464,
+   "stars": 10297,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 340,
-   "stars": 9146,
+   "gained": 358,
+   "stars": 9186,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 190,
-   "stars": 110350,
+   "gained": 197,
+   "stars": 110387,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 167,
-   "stars": 6775,
+   "gained": 159,
+   "stars": 6793,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 139,
-   "stars": 5658,
+   "gained": 135,
+   "stars": 5673,
    "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
    "tool": "agent-memory",
    "repo": "tigerless-labs/agent-memory",
-   "gained": 90,
-   "stars": 3074,
+   "gained": 86,
+   "stars": 3086,
    "url": "https://github.com/tigerless-labs/agent-memory"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 35,
-   "stars": 4161,
+   "gained": 33,
+   "stars": 4165,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "shadcn lint",
    "repo": "shadcn-ui/lint",
    "gained": 17,
-   "stars": 3895,
+   "stars": 3896,
    "url": "https://github.com/shadcn-ui/lint"
   }
  ],
  "hn": [
-  {
-   "tool": "Claude",
-   "stories": 10,
-   "points": 2981,
-   "top_title": "“I can't give you that tokenizer”",
-   "top_url": "https://news.ycombinator.com/item?id=50999227"
-  },
   {
    "tool": "Devin",
    "stories": 1,
@@ -92,10 +85,17 @@
   },
   {
    "tool": "Perplexity",
-   "stories": 4,
-   "points": 157,
+   "stories": 3,
+   "points": 156,
    "top_title": "Perplexity for Engineering",
    "top_url": "https://news.ycombinator.com/item?id=51028620"
+  },
+  {
+   "tool": "Claude",
+   "stories": 8,
+   "points": 34,
+   "top_title": "Claude says this is the Ultimate Question (whose answer is 42)",
+   "top_url": "https://news.ycombinator.com/item?id=51014469"
   },
   {
    "tool": "Google AI Mode",
@@ -112,9 +112,16 @@
    "top_url": "https://news.ycombinator.com/item?id=51013979"
   },
   {
+   "tool": "OpenCode",
+   "stories": 1,
+   "points": 4,
+   "top_title": "OpenCode 2.7",
+   "top_url": "https://news.ycombinator.com/item?id=51103328"
+  },
+  {
    "tool": "OpenHands",
-   "stories": 2,
-   "points": 3,
+   "stories": 1,
+   "points": 2,
    "top_title": "Openhands Joins Micro1",
    "top_url": "https://news.ycombinator.com/item?id=51053918"
   },
@@ -133,18 +140,11 @@
    "top_url": "https://news.ycombinator.com/item?id=51010842"
   },
   {
-   "tool": "Higgsfield",
+   "tool": "Google AI Studio (Build)",
    "stories": 1,
-   "points": 2,
-   "top_title": "Higgsfield Anime Studio: Short Story to Anime Video",
-   "top_url": "https://news.ycombinator.com/item?id=51000878"
-  },
-  {
-   "tool": "Zapier",
-   "stories": 1,
-   "points": 2,
-   "top_title": "Claude Opus 5.6 – Business Workfows – Detailed Test Report (Zapier)",
-   "top_url": "https://news.ycombinator.com/item?id=51001848"
+   "points": 1,
+   "top_title": "Pelican Campus Quest",
+   "top_url": "https://news.ycombinator.com/item?id=51011071"
   }
  ]
 }
