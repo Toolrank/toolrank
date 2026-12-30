@@ -1,77 +1,77 @@
 {
- "fetched": "2026-12-29 18:03 UTC",
- "fetched_ts": 1798567386,
- "stars_baseline": "2026-12-22",
+ "fetched": "2026-12-30 15:12 UTC",
+ "fetched_ts": 1798643563,
+ "stars_baseline": "2026-12-23",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 1483,
-   "stars": 116821,
+   "gained": 1567,
+   "stars": 116971,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 875,
-   "stars": 33456,
+   "gained": 700,
+   "stars": 33532,
    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 464,
-   "stars": 10297,
+   "gained": 481,
+   "stars": 10372,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 358,
-   "stars": 9186,
+   "gained": 356,
+   "stars": 9209,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 197,
-   "stars": 110387,
+   "gained": 220,
+   "stars": 110426,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 159,
-   "stars": 6793,
+   "gained": 148,
+   "stars": 6819,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 135,
-   "stars": 5673,
+   "gained": 122,
+   "stars": 5685,
    "url": "https://github.com/ZJU-REAL/Easel"
-  },
-  {
-   "tool": "agent-memory",
-   "repo": "tigerless-labs/agent-memory",
-   "gained": 86,
-   "stars": 3086,
-   "url": "https://github.com/tigerless-labs/agent-memory"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 33,
-   "stars": 4165,
+   "gained": 51,
+   "stars": 4192,
    "url": "https://github.com/Nanako0129/sepia"
+  },
+  {
+   "tool": "agent-memory",
+   "repo": "tigerless-labs/agent-memory",
+   "gained": 48,
+   "stars": 3067,
+   "url": "https://github.com/tigerless-labs/agent-memory"
   },
   {
    "tool": "shadcn lint",
    "repo": "shadcn-ui/lint",
-   "gained": 17,
-   "stars": 3896,
+   "gained": 18,
+   "stars": 3898,
    "url": "https://github.com/shadcn-ui/lint"
   }
  ],
@@ -79,7 +79,7 @@
   {
    "tool": "Devin",
    "stories": 1,
-   "points": 572,
+   "points": 574,
    "top_title": "Neon vs. Opus: we measured what benchmarks can't tell you",
    "top_url": "https://news.ycombinator.com/item?id=51030851"
   },
@@ -93,23 +93,9 @@
   {
    "tool": "Claude",
    "stories": 8,
-   "points": 34,
-   "top_title": "Claude says this is the Ultimate Question (whose answer is 42)",
-   "top_url": "https://news.ycombinator.com/item?id=51014469"
-  },
-  {
-   "tool": "Google AI Mode",
-   "stories": 2,
-   "points": 14,
-   "top_title": "Google Doodle Is Dead",
-   "top_url": "https://news.ycombinator.com/item?id=51019982"
-  },
-  {
-   "tool": "Lovable",
-   "stories": 1,
-   "points": 6,
-   "top_title": "Build iPhone and Android Apps with Lovable",
-   "top_url": "https://news.ycombinator.com/item?id=51013979"
+   "points": 104,
+   "top_title": "Opus 5.6 refuses to write Umber Finch",
+   "top_url": "https://news.ycombinator.com/item?id=51109563"
   },
   {
    "tool": "OpenCode",
@@ -133,18 +119,32 @@
    "top_url": "https://news.ycombinator.com/item?id=51028428"
   },
   {
-   "tool": "Photoroom",
-   "stories": 1,
-   "points": 2,
-   "top_title": "MiniMax H3 video inference from 30 s to 2.7 s, end to end",
-   "top_url": "https://news.ycombinator.com/item?id=51010842"
-  },
-  {
-   "tool": "Google AI Studio (Build)",
+   "tool": "Lovable",
    "stories": 1,
    "points": 1,
-   "top_title": "Pelican Campus Quest",
-   "top_url": "https://news.ycombinator.com/item?id=51011071"
+   "top_title": "Photobooth website using MagicHour AI",
+   "top_url": "https://news.ycombinator.com/item?id=51108972"
+  },
+  {
+   "tool": "CodeRabbit",
+   "stories": 1,
+   "points": 1,
+   "top_title": "What It Takes to Watch 10k Open Source Packages Around the Clock",
+   "top_url": "https://news.ycombinator.com/item?id=51039917"
+  },
+  {
+   "tool": "ElevenLabs",
+   "stories": 1,
+   "points": 1,
+   "top_title": "ElevenLabs Engineers OSS Fund gives $52,200 for open source",
+   "top_url": "https://news.ycombinator.com/item?id=51049633"
+  },
+  {
+   "tool": "Google AI Mode",
+   "stories": 1,
+   "points": 1,
+   "top_title": "WJb v2",
+   "top_url": "https://news.ycombinator.com/item?id=51036609"
   }
  ]
 }
