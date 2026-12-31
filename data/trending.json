@@ -1,101 +1,94 @@
 {
- "fetched": "2026-12-30 15:12 UTC",
- "fetched_ts": 1798643563,
- "stars_baseline": "2026-12-23",
+ "fetched": "2026-12-31 18:47 UTC",
+ "fetched_ts": 1798742845,
+ "stars_baseline": "2026-12-24",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 1567,
-   "stars": 116971,
+   "gained": 1669,
+   "stars": 117132,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 700,
-   "stars": 33532,
+   "gained": 636,
+   "stars": 33631,
    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 481,
-   "stars": 10372,
+   "gained": 560,
+   "stars": 10494,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 356,
-   "stars": 9209,
+   "gained": 397,
+   "stars": 9329,
    "url": "https://github.com/Oldcircle/geo-sleuth"
+  },
+  {
+   "tool": "agent-memory",
+   "repo": "tigerless-labs/agent-memory",
+   "gained": 374,
+   "stars": 3052,
+   "url": "https://github.com/tigerless-labs/agent-memory"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 220,
-   "stars": 110426,
+   "gained": 261,
+   "stars": 110491,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 148,
-   "stars": 6819,
+   "gained": 147,
+   "stars": 6841,
    "url": "https://github.com/nateherkai/scroll-craft"
-  },
-  {
-   "tool": "Easel",
-   "repo": "ZJU-REAL/Easel",
-   "gained": 122,
-   "stars": 5685,
-   "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 51,
-   "stars": 4192,
+   "gained": 126,
+   "stars": 4272,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
-   "tool": "agent-memory",
-   "repo": "tigerless-labs/agent-memory",
-   "gained": 48,
-   "stars": 3067,
-   "url": "https://github.com/tigerless-labs/agent-memory"
+   "tool": "Easel",
+   "repo": "ZJU-REAL/Easel",
+   "gained": 104,
+   "stars": 5700,
+   "url": "https://github.com/ZJU-REAL/Easel"
   },
   {
-   "tool": "shadcn lint",
-   "repo": "shadcn-ui/lint",
-   "gained": 18,
-   "stars": 3898,
-   "url": "https://github.com/shadcn-ui/lint"
+   "tool": "ReelMimic",
+   "repo": "edenfunf/reelmimic",
+   "gained": 44,
+   "stars": 2135,
+   "url": "https://github.com/edenfunf/reelmimic"
   }
  ],
  "hn": [
   {
-   "tool": "Devin",
-   "stories": 1,
-   "points": 574,
-   "top_title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-   "top_url": "https://news.ycombinator.com/item?id=51030851"
+   "tool": "Claude",
+   "stories": 6,
+   "points": 100,
+   "top_title": "Opus 5.6 refuses to write Umber Finch",
+   "top_url": "https://news.ycombinator.com/item?id=51109563"
   },
   {
    "tool": "Perplexity",
-   "stories": 3,
-   "points": 156,
-   "top_title": "Perplexity for Engineering",
-   "top_url": "https://news.ycombinator.com/item?id=51028620"
-  },
-  {
-   "tool": "Claude",
-   "stories": 8,
-   "points": 104,
-   "top_title": "Opus 5.6 refuses to write Umber Finch",
-   "top_url": "https://news.ycombinator.com/item?id=51109563"
+   "stories": 2,
+   "points": 58,
+   "top_title": "How Perplexity made sessions faster",
+   "top_url": "https://news.ycombinator.com/item?id=51048822"
   },
   {
    "tool": "OpenCode",
@@ -112,13 +105,6 @@
    "top_url": "https://news.ycombinator.com/item?id=51053918"
   },
   {
-   "tool": "Stability AI",
-   "stories": 1,
-   "points": 2,
-   "top_title": "Stable Audio Signature Models: make an audio model yours",
-   "top_url": "https://news.ycombinator.com/item?id=51028428"
-  },
-  {
    "tool": "Lovable",
    "stories": 1,
    "points": 1,
@@ -129,8 +115,8 @@
    "tool": "CodeRabbit",
    "stories": 1,
    "points": 1,
-   "top_title": "What It Takes to Watch 10k Open Source Packages Around the Clock",
-   "top_url": "https://news.ycombinator.com/item?id=51039917"
+   "top_title": "If nobody reads the code, why bother with pull requests?",
+   "top_url": "https://news.ycombinator.com/item?id=51130096"
   },
   {
    "tool": "ElevenLabs",
@@ -140,11 +126,11 @@
    "top_url": "https://news.ycombinator.com/item?id=51049633"
   },
   {
-   "tool": "Google AI Mode",
+   "tool": "Kagi",
    "stories": 1,
    "points": 1,
-   "top_title": "WJb v2",
-   "top_url": "https://news.ycombinator.com/item?id=51036609"
+   "top_title": "Favorite Holiday Movies, by Kagians",
+   "top_url": "https://news.ycombinator.com/item?id=51050159"
   }
  ]
 }
