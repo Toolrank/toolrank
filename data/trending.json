@@ -1,94 +1,94 @@
 {
- "fetched": "2026-12-31 18:47 UTC",
- "fetched_ts": 1798742845,
- "stars_baseline": "2026-12-24",
+ "fetched": "2027-01-01 17:26 UTC",
+ "fetched_ts": 1798824408,
+ "stars_baseline": "2026-12-25",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 1669,
-   "stars": 117132,
+   "gained": 1675,
+   "stars": 117239,
    "url": "https://github.com/openai/whisper"
   },
   {
    "tool": "Anatomy",
    "repo": "wheresryan22/anatomy",
-   "gained": 636,
-   "stars": 33631,
+   "gained": 595,
+   "stars": 33694,
    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 560,
-   "stars": 10494,
+   "gained": 592,
+   "stars": 10581,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 397,
-   "stars": 9329,
+   "gained": 365,
+   "stars": 9356,
    "url": "https://github.com/Oldcircle/geo-sleuth"
-  },
-  {
-   "tool": "agent-memory",
-   "repo": "tigerless-labs/agent-memory",
-   "gained": 374,
-   "stars": 3052,
-   "url": "https://github.com/tigerless-labs/agent-memory"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 261,
-   "stars": 110491,
+   "gained": 251,
+   "stars": 110513,
    "url": "https://github.com/google-gemini/gemini-cli"
-  },
-  {
-   "tool": "scroll-craft",
-   "repo": "nateherkai/scroll-craft",
-   "gained": 147,
-   "stars": 6841,
-   "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 126,
-   "stars": 4272,
+   "gained": 130,
+   "stars": 4281,
    "url": "https://github.com/Nanako0129/sepia"
+  },
+  {
+   "tool": "scroll-craft",
+   "repo": "nateherkai/scroll-craft",
+   "gained": 125,
+   "stars": 6851,
+   "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 104,
-   "stars": 5700,
+   "gained": 97,
+   "stars": 5711,
    "url": "https://github.com/ZJU-REAL/Easel"
+  },
+  {
+   "tool": "agent-memory",
+   "repo": "tigerless-labs/agent-memory",
+   "gained": 78,
+   "stars": 3070,
+   "url": "https://github.com/tigerless-labs/agent-memory"
   },
   {
    "tool": "ReelMimic",
    "repo": "edenfunf/reelmimic",
-   "gained": 44,
-   "stars": 2135,
+   "gained": 50,
+   "stars": 2145,
    "url": "https://github.com/edenfunf/reelmimic"
   }
  ],
  "hn": [
   {
    "tool": "Claude",
-   "stories": 6,
-   "points": 100,
+   "stories": 5,
+   "points": 97,
    "top_title": "Opus 5.6 refuses to write Umber Finch",
    "top_url": "https://news.ycombinator.com/item?id=51109563"
   },
   {
-   "tool": "Perplexity",
-   "stories": 2,
-   "points": 58,
-   "top_title": "How Perplexity made sessions faster",
-   "top_url": "https://news.ycombinator.com/item?id=51048822"
+   "tool": "Zapier",
+   "stories": 1,
+   "points": 12,
+   "top_title": "Zapier: Unauthorized access to internal analytics tool (Looker)",
+   "top_url": "https://news.ycombinator.com/item?id=51140295"
   },
   {
    "tool": "OpenCode",
@@ -105,11 +105,25 @@
    "top_url": "https://news.ycombinator.com/item?id=51053918"
   },
   {
+   "tool": "Framer",
+   "stories": 1,
+   "points": 2,
+   "top_title": "Framer supports backups with previous and selective restoration",
+   "top_url": "https://news.ycombinator.com/item?id=51145985"
+  },
+  {
    "tool": "Lovable",
    "stories": 1,
    "points": 1,
    "top_title": "Photobooth website using MagicHour AI",
    "top_url": "https://news.ycombinator.com/item?id=51108972"
+  },
+  {
+   "tool": "Replit",
+   "stories": 1,
+   "points": 1,
+   "top_title": "Agent Habitat Architecture",
+   "top_url": "https://news.ycombinator.com/item?id=51143833"
   },
   {
    "tool": "CodeRabbit",
@@ -119,18 +133,11 @@
    "top_url": "https://news.ycombinator.com/item?id=51130096"
   },
   {
-   "tool": "ElevenLabs",
+   "tool": "Qodo",
    "stories": 1,
    "points": 1,
-   "top_title": "ElevenLabs Engineers OSS Fund gives $52,200 for open source",
-   "top_url": "https://news.ycombinator.com/item?id=51049633"
-  },
-  {
-   "tool": "Kagi",
-   "stories": 1,
-   "points": 1,
-   "top_title": "Favorite Holiday Movies, by Kagians",
-   "top_url": "https://news.ycombinator.com/item?id=51050159"
+   "top_title": "Qodo Ultra for the changes that matter most",
+   "top_url": "https://news.ycombinator.com/item?id=51147835"
   }
  ]
 }
