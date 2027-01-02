@@ -1,92 +1,92 @@
 {
- "fetched": "2027-01-01 17:26 UTC",
- "fetched_ts": 1798824408,
- "stars_baseline": "2026-12-25",
+ "fetched": "2027-01-02 14:29 UTC",
+ "fetched_ts": 1798900179,
+ "stars_baseline": "2026-12-26",
  "repos_tracked": 16,
  "stars": [
   {
    "tool": "OpenAI Whisper",
    "repo": "openai/whisper",
-   "gained": 1675,
-   "stars": 117239,
+   "gained": 1663,
+   "stars": 117386,
    "url": "https://github.com/openai/whisper"
-  },
-  {
-   "tool": "Anatomy",
-   "repo": "wheresryan22/anatomy",
-   "gained": 595,
-   "stars": 33694,
-   "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "logo-design-skill",
    "repo": "kaankiziltug/logo-design-skill",
-   "gained": 592,
-   "stars": 10581,
+   "gained": 618,
+   "stars": 10660,
    "url": "https://github.com/kaankiziltug/logo-design-skill"
+  },
+  {
+   "tool": "Anatomy",
+   "repo": "wheresryan22/anatomy",
+   "gained": 584,
+   "stars": 33758,
+   "url": "https://github.com/wheresryan22/anatomy"
   },
   {
    "tool": "geo-sleuth",
    "repo": "Oldcircle/geo-sleuth",
-   "gained": 365,
-   "stars": 9356,
+   "gained": 363,
+   "stars": 9404,
    "url": "https://github.com/Oldcircle/geo-sleuth"
   },
   {
    "tool": "Gemini CLI",
    "repo": "google-gemini/gemini-cli",
-   "gained": 251,
-   "stars": 110513,
+   "gained": 254,
+   "stars": 110538,
    "url": "https://github.com/google-gemini/gemini-cli"
   },
   {
    "tool": "Sepia",
    "repo": "Nanako0129/sepia",
-   "gained": 130,
-   "stars": 4281,
+   "gained": 139,
+   "stars": 4293,
    "url": "https://github.com/Nanako0129/sepia"
   },
   {
    "tool": "scroll-craft",
    "repo": "nateherkai/scroll-craft",
-   "gained": 125,
-   "stars": 6851,
+   "gained": 128,
+   "stars": 6866,
    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
    "tool": "Easel",
    "repo": "ZJU-REAL/Easel",
-   "gained": 97,
-   "stars": 5711,
+   "gained": 85,
+   "stars": 5716,
    "url": "https://github.com/ZJU-REAL/Easel"
-  },
-  {
-   "tool": "agent-memory",
-   "repo": "tigerless-labs/agent-memory",
-   "gained": 78,
-   "stars": 3070,
-   "url": "https://github.com/tigerless-labs/agent-memory"
   },
   {
    "tool": "ReelMimic",
    "repo": "edenfunf/reelmimic",
-   "gained": 50,
-   "stars": 2145,
+   "gained": 59,
+   "stars": 2158,
    "url": "https://github.com/edenfunf/reelmimic"
+  },
+  {
+   "tool": "agent-memory",
+   "repo": "tigerless-labs/agent-memory",
+   "gained": 49,
+   "stars": 3071,
+   "url": "https://github.com/tigerless-labs/agent-memory"
   }
  ],
  "hn": [
   {
    "tool": "Claude",
    "stories": 5,
-   "points": 97,
+   "points": 98,
    "top_title": "Opus 5.6 refuses to write Umber Finch",
    "top_url": "https://news.ycombinator.com/item?id=51109563"
   },
   {
    "tool": "Zapier",
    "stories": 1,
-   "points": 12,
+   "points": 14,
    "top_title": "Zapier: Unauthorized access to internal analytics tool (Looker)",
    "top_url": "https://news.ycombinator.com/item?id=51140295"
   },
@@ -96,13 +96,6 @@
    "points": 4,
    "top_title": "OpenCode 2.7",
    "top_url": "https://news.ycombinator.com/item?id=51103328"
-  },
-  {
-   "tool": "OpenHands",
-   "stories": 1,
-   "points": 2,
-   "top_title": "Openhands Joins Micro1",
-   "top_url": "https://news.ycombinator.com/item?id=51053918"
   },
   {
    "tool": "Framer",
